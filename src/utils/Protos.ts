@@ -66,7 +66,8 @@ export { SnackbarMessage } from '../../protos/generated/video_streaming/snackbar
 export { UMPPartId } from '../../protos/generated/video_streaming/ump_part_id.js';
 export { ReloadPlaybackContext, ReloadPlaybackParams } from '../../protos/generated/video_streaming/reload_player_response.js';
 export { FormatSelectionConfig } from '../../protos/generated/video_streaming/format_selection_config.js';
-
+export { EnabledTrackTypesBitfield } from '../../protos/generated/video_streaming/enabled_track_types_bitfield.js';
+ 
 export {
   FormatId,
   KeyValuePair,
