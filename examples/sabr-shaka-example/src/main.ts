@@ -7,6 +7,7 @@ import { ShakaPlayerAdapter } from './ShakaPlayerAdapter.js';
 import { checkExtension, fetchFunction } from './helpers.js';
 import { botguardService } from './BotguardService.js';
 
+// @ts-expect-error - ???
 import 'shaka-player/dist/controls.css';
 
 const videoElement = document.getElementById('video') as HTMLVideoElement;
@@ -175,10 +176,8 @@ async function loadVideo(videoId: string) {
         videoId,
         contentCheckOk: true,
         racyCheckOk: true,
+        client: 'VISIONOS',
         playbackContext: {
-          adPlaybackContext: {
-            pyv: true
-          },
           contentPlaybackContext: {
             signatureTimestamp: innertube.session.player?.signature_timestamp
           },
@@ -188,7 +187,7 @@ async function loadVideo(videoId: string) {
 
       const parsedInfo = new YT.VideoInfo([ reloadedInfo ], innertube.actions, cpn);
       sabrAdapter.setStreamingURL(await innertube.session.player!.decipher(parsedInfo.streaming_data?.server_abr_streaming_url));
-      sabrAdapter.setUstreamerConfig(videoInfo.player_config?.media_common_config.media_ustreamer_request_config?.video_playback_ustreamer_config);
+      sabrAdapter.setUstreamerConfig(parsedInfo.player_config?.media_common_config.media_ustreamer_request_config?.video_playback_ustreamer_config);
     });
 
     sabrAdapter.attach(player);
