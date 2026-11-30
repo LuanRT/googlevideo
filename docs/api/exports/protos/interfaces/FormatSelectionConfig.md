@@ -2,7 +2,7 @@
 
 # Interface: FormatSelectionConfig
 
-Defined in: [protos/generated/video\_streaming/format\_selection\_config.ts:12](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/format_selection_config.ts#L12)
+Defined in: [protos/generated/video\_streaming/format\_selection\_config.ts:14](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/format_selection_config.ts#L14)
 
 ## Properties
 
@@ -10,20 +10,20 @@ Defined in: [protos/generated/video\_streaming/format\_selection\_config.ts:12](
 
 > **itags**: `number`[]
 
-Defined in: [protos/generated/video\_streaming/format\_selection\_config.ts:13](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/format_selection_config.ts#L13)
+Defined in: [protos/generated/video\_streaming/format\_selection\_config.ts:15](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/format_selection_config.ts#L15)
 
 ***
 
 ### videoId?
 
-> `optional` **videoId**: `string`
+> `optional` **videoId?**: `string`
 
-Defined in: [protos/generated/video\_streaming/format\_selection\_config.ts:14](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/format_selection_config.ts#L14)
+Defined in: [protos/generated/video\_streaming/format\_selection\_config.ts:16](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/format_selection_config.ts#L16)
 
 ***
 
 ### resolution?
 
-> `optional` **resolution**: `number`
+> `optional` **resolution?**: `number`
 
-Defined in: [protos/generated/video\_streaming/format\_selection\_config.ts:15](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/format_selection_config.ts#L15)
+Defined in: [protos/generated/video\_streaming/format\_selection\_config.ts:17](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/format_selection_config.ts#L17)

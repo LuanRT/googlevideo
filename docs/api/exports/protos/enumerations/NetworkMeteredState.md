@@ -2,7 +2,7 @@
 
 # Enumeration: NetworkMeteredState
 
-Defined in: [protos/generated/misc/common.ts:53](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/misc/common.ts#L53)
+Defined in: [protos/generated/misc/common.ts:55](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/misc/common.ts#L55)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [protos/generated/misc/common.ts:53](https://github.com/LuanRT/googl
 
 > **UNKNOWN**: `0`
 
-Defined in: [protos/generated/misc/common.ts:54](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/misc/common.ts#L54)
+Defined in: [protos/generated/misc/common.ts:56](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/misc/common.ts#L56)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [protos/generated/misc/common.ts:54](https://github.com/LuanRT/googl
 
 > **UNMETERED**: `1`
 
-Defined in: [protos/generated/misc/common.ts:55](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/misc/common.ts#L55)
+Defined in: [protos/generated/misc/common.ts:57](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/misc/common.ts#L57)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [protos/generated/misc/common.ts:55](https://github.com/LuanRT/googl
 
 > **METERED**: `2`
 
-Defined in: [protos/generated/misc/common.ts:56](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/misc/common.ts#L56)
+Defined in: [protos/generated/misc/common.ts:58](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/misc/common.ts#L58)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [protos/generated/misc/common.ts:56](https://github.com/LuanRT/googl
 
 > **UNRECOGNIZED**: `-1`
 
-Defined in: [protos/generated/misc/common.ts:57](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/misc/common.ts#L57)
+Defined in: [protos/generated/misc/common.ts:59](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/misc/common.ts#L59)

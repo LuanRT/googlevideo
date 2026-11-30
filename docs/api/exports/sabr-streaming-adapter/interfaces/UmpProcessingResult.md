@@ -2,15 +2,15 @@
 
 # Interface: UmpProcessingResult
 
-Defined in: [src/core/SabrUmpProcessor.ts:36](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/core/SabrUmpProcessor.ts#L36)
+Defined in: [src/core/SabrUmpProcessor.ts:36](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/core/SabrUmpProcessor.ts#L36)
 
 ## Properties
 
 ### data?
 
-> `optional` **data**: `Uint8Array`\<`ArrayBufferLike`\>
+> `optional` **data?**: `Uint8Array`\<`ArrayBufferLike`\>
 
-Defined in: [src/core/SabrUmpProcessor.ts:37](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/core/SabrUmpProcessor.ts#L37)
+Defined in: [src/core/SabrUmpProcessor.ts:37](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/core/SabrUmpProcessor.ts#L37)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [src/core/SabrUmpProcessor.ts:37](https://github.com/LuanRT/googlevi
 
 > **done**: `boolean`
 
-Defined in: [src/core/SabrUmpProcessor.ts:38](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/core/SabrUmpProcessor.ts#L38)
+Defined in: [src/core/SabrUmpProcessor.ts:38](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/core/SabrUmpProcessor.ts#L38)

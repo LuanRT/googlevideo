@@ -2,7 +2,7 @@
 
 # Enumeration: VideoQualitySetting
 
-Defined in: [protos/generated/misc/common.ts:28](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/misc/common.ts#L28)
+Defined in: [protos/generated/misc/common.ts:30](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/misc/common.ts#L30)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [protos/generated/misc/common.ts:28](https://github.com/LuanRT/googl
 
 > **UNKNOWN**: `0`
 
-Defined in: [protos/generated/misc/common.ts:29](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/misc/common.ts#L29)
+Defined in: [protos/generated/misc/common.ts:31](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/misc/common.ts#L31)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [protos/generated/misc/common.ts:29](https://github.com/LuanRT/googl
 
 > **HIGHER\_QUALITY**: `1`
 
-Defined in: [protos/generated/misc/common.ts:30](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/misc/common.ts#L30)
+Defined in: [protos/generated/misc/common.ts:32](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/misc/common.ts#L32)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [protos/generated/misc/common.ts:30](https://github.com/LuanRT/googl
 
 > **DATA\_SAVER**: `2`
 
-Defined in: [protos/generated/misc/common.ts:31](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/misc/common.ts#L31)
+Defined in: [protos/generated/misc/common.ts:33](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/misc/common.ts#L33)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [protos/generated/misc/common.ts:31](https://github.com/LuanRT/googl
 
 > **ADVANCED\_MENU**: `3`
 
-Defined in: [protos/generated/misc/common.ts:32](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/misc/common.ts#L32)
+Defined in: [protos/generated/misc/common.ts:34](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/misc/common.ts#L34)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [protos/generated/misc/common.ts:32](https://github.com/LuanRT/googl
 
 > **UNRECOGNIZED**: `-1`
 
-Defined in: [protos/generated/misc/common.ts:33](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/misc/common.ts#L33)
+Defined in: [protos/generated/misc/common.ts:35](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/misc/common.ts#L35)

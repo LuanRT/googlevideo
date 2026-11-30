@@ -2,12 +2,12 @@
 
 # Interface: UstreamerFlags
 
-Defined in: [protos/generated/video\_streaming/innertube\_request.ts:27](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/innertube_request.ts#L27)
+Defined in: [protos/generated/video\_streaming/innertube\_request.ts:29](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/innertube_request.ts#L29)
 
 ## Properties
 
 ### sendVideoPlaybackConfig?
 
-> `optional` **sendVideoPlaybackConfig**: `boolean`
+> `optional` **sendVideoPlaybackConfig?**: `boolean`
 
-Defined in: [protos/generated/video\_streaming/innertube\_request.ts:28](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/innertube_request.ts#L28)
+Defined in: [protos/generated/video\_streaming/innertube\_request.ts:30](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/innertube_request.ts#L30)

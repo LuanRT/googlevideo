@@ -2,15 +2,15 @@
 
 # Interface: SabrPlaybackOptions
 
-Defined in: [src/types/sabrStreamTypes.ts:124](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L124)
+Defined in: [src/types/sabrStreamTypes.ts:124](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L124)
 
 ## Properties
 
 ### videoFormat?
 
-> `optional` **videoFormat**: `number` \| [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md) \| (`formats`) => [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md) \| `undefined`
+> `optional` **videoFormat?**: `number` \| [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md) \| ((`formats`) => [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md) \| `undefined`)
 
-Defined in: [src/types/sabrStreamTypes.ts:128](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L128)
+Defined in: [src/types/sabrStreamTypes.ts:128](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L128)
 
 Can be a format ID number, a SabrFormat object, or a function that selects a format from the available formats array.
 
@@ -18,9 +18,9 @@ Can be a format ID number, a SabrFormat object, or a function that selects a for
 
 ### audioFormat?
 
-> `optional` **audioFormat**: `number` \| [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md) \| (`formats`) => [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md) \| `undefined`
+> `optional` **audioFormat?**: `number` \| [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md) \| ((`formats`) => [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md) \| `undefined`)
 
-Defined in: [src/types/sabrStreamTypes.ts:132](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L132)
+Defined in: [src/types/sabrStreamTypes.ts:132](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L132)
 
 Can be a format ID number, a SabrFormat object, or a function that selects a format from the available formats array.
 
@@ -28,25 +28,25 @@ Can be a format ID number, a SabrFormat object, or a function that selects a for
 
 ### videoPreferences?
 
-> `optional` **videoPreferences**: [`VideoFormatPreferences`](VideoFormatPreferences.md)
+> `optional` **videoPreferences?**: [`VideoFormatPreferences`](VideoFormatPreferences.md)
 
-Defined in: [src/types/sabrStreamTypes.ts:133](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L133)
+Defined in: [src/types/sabrStreamTypes.ts:133](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L133)
 
 ***
 
 ### audioPreferences?
 
-> `optional` **audioPreferences**: [`AudioFormatPreferences`](AudioFormatPreferences.md)
+> `optional` **audioPreferences?**: [`AudioFormatPreferences`](AudioFormatPreferences.md)
 
-Defined in: [src/types/sabrStreamTypes.ts:134](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L134)
+Defined in: [src/types/sabrStreamTypes.ts:134](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L134)
 
 ***
 
 ### maxRetries?
 
-> `optional` **maxRetries**: `number`
+> `optional` **maxRetries?**: `number`
 
-Defined in: [src/types/sabrStreamTypes.ts:139](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L139)
+Defined in: [src/types/sabrStreamTypes.ts:139](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L139)
 
 Maximum number of retries for failed requests.
 
@@ -60,9 +60,9 @@ Maximum number of retries for failed requests.
 
 ### stallDetectionMs?
 
-> `optional` **stallDetectionMs**: `number`
+> `optional` **stallDetectionMs?**: `number`
 
-Defined in: [src/types/sabrStreamTypes.ts:144](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L144)
+Defined in: [src/types/sabrStreamTypes.ts:144](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L144)
 
 Duration in milliseconds after which a stall is detected if no progress is made.
 
@@ -76,17 +76,17 @@ Duration in milliseconds after which a stall is detected if no progress is made.
 
 ### enabledTrackTypes?
 
-> `optional` **enabledTrackTypes**: [`EnabledTrackTypes`](../../utils/enumerations/EnabledTrackTypes.md)
+> `optional` **enabledTrackTypes?**: [`EnabledTrackTypes`](../../utils/enumerations/EnabledTrackTypes.md)
 
-Defined in: [src/types/sabrStreamTypes.ts:145](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L145)
+Defined in: [src/types/sabrStreamTypes.ts:145](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L145)
 
 ***
 
 ### startTimeMs?
 
-> `optional` **startTimeMs**: `number`
+> `optional` **startTimeMs?**: `number`
 
-Defined in: [src/types/sabrStreamTypes.ts:146](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L146)
+Defined in: [src/types/sabrStreamTypes.ts:146](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L146)
 
 ***
 
@@ -94,14 +94,14 @@ Defined in: [src/types/sabrStreamTypes.ts:146](https://github.com/LuanRT/googlev
 
 > **isPostLiveDvr**: `boolean`
 
-Defined in: [src/types/sabrStreamTypes.ts:147](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L147)
+Defined in: [src/types/sabrStreamTypes.ts:147](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L147)
 
 ***
 
 ### snapshot?
 
-> `optional` **snapshot**: [`SabrSnapshot`](SabrSnapshot.md)
+> `optional` **snapshot?**: [`SabrSnapshot`](SabrSnapshot.md)
 
-Defined in: [src/types/sabrStreamTypes.ts:151](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L151)
+Defined in: [src/types/sabrStreamTypes.ts:151](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L151)
 
 If provided, the stream will attempt to continue from the given snapshot.

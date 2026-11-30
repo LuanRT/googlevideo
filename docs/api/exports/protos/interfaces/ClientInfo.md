@@ -2,60 +2,60 @@
 
 # Interface: ClientInfo
 
-Defined in: [protos/generated/video\_streaming/streamer\_context.ts:23](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/streamer_context.ts#L23)
+Defined in: [protos/generated/video\_streaming/streamer\_context.ts:25](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/streamer_context.ts#L25)
 
 ## Properties
 
 ### hl?
 
-> `optional` **hl**: `string`
+> `optional` **hl?**: `string`
 
-Defined in: [protos/generated/video\_streaming/streamer\_context.ts:24](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/streamer_context.ts#L24)
+Defined in: [protos/generated/video\_streaming/streamer\_context.ts:26](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/streamer_context.ts#L26)
 
 ***
 
 ### deviceMake?
 
-> `optional` **deviceMake**: `string`
+> `optional` **deviceMake?**: `string`
 
-Defined in: [protos/generated/video\_streaming/streamer\_context.ts:25](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/streamer_context.ts#L25)
+Defined in: [protos/generated/video\_streaming/streamer\_context.ts:27](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/streamer_context.ts#L27)
 
 ***
 
 ### deviceModel?
 
-> `optional` **deviceModel**: `string`
+> `optional` **deviceModel?**: `string`
 
-Defined in: [protos/generated/video\_streaming/streamer\_context.ts:26](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/streamer_context.ts#L26)
+Defined in: [protos/generated/video\_streaming/streamer\_context.ts:28](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/streamer_context.ts#L28)
 
 ***
 
 ### clientName?
 
-> `optional` **clientName**: `number`
+> `optional` **clientName?**: `number`
 
-Defined in: [protos/generated/video\_streaming/streamer\_context.ts:27](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/streamer_context.ts#L27)
+Defined in: [protos/generated/video\_streaming/streamer\_context.ts:29](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/streamer_context.ts#L29)
 
 ***
 
 ### clientVersion?
 
-> `optional` **clientVersion**: `string`
+> `optional` **clientVersion?**: `string`
 
-Defined in: [protos/generated/video\_streaming/streamer\_context.ts:28](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/streamer_context.ts#L28)
+Defined in: [protos/generated/video\_streaming/streamer\_context.ts:30](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/streamer_context.ts#L30)
 
 ***
 
 ### osName?
 
-> `optional` **osName**: `string`
+> `optional` **osName?**: `string`
 
-Defined in: [protos/generated/video\_streaming/streamer\_context.ts:29](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/streamer_context.ts#L29)
+Defined in: [protos/generated/video\_streaming/streamer\_context.ts:31](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/streamer_context.ts#L31)
 
 ***
 
 ### osVersion?
 
-> `optional` **osVersion**: `string`
+> `optional` **osVersion?**: `string`
 
-Defined in: [protos/generated/video\_streaming/streamer\_context.ts:30](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/streamer_context.ts#L30)
+Defined in: [protos/generated/video\_streaming/streamer\_context.ts:32](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/streamer_context.ts#L32)

@@ -1,10 +1,10 @@
 [googlevideo](../../../README.md) / [exports/sabr-streaming-adapter](../README.md) / OnReloadPlayerResponseCb
 
-# Type Alias: OnReloadPlayerResponseCb()
+# Type Alias: OnReloadPlayerResponseCb
 
 > **OnReloadPlayerResponseCb** = (`reloadPlaybackContext`) => `Promise`\<`void`\>
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:44](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L44)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:44](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L44)
 
 ## Parameters
 

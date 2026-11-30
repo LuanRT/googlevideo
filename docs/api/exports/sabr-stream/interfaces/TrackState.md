@@ -2,7 +2,7 @@
 
 # Interface: TrackState
 
-Defined in: [src/types/sabrStreamTypes.ts:232](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L232)
+Defined in: [src/types/sabrStreamTypes.ts:232](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L232)
 
 ## Extends
 
@@ -12,17 +12,17 @@ Defined in: [src/types/sabrStreamTypes.ts:232](https://github.com/LuanRT/googlev
 
 ### trackedSegments?
 
-> `optional` **trackedSegments**: \[`number`, [`CompletedSegment`](CompletedSegment.md)\][]
+> `optional` **trackedSegments?**: \[`number`, [`CompletedSegment`](CompletedSegment.md)\][]
 
-Defined in: [src/types/sabrStreamTypes.ts:233](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L233)
+Defined in: [src/types/sabrStreamTypes.ts:233](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L233)
 
 ***
 
 ### formatId?
 
-> `optional` **formatId**: [`FormatId`](../../protos/interfaces/FormatId.md)
+> `optional` **formatId?**: [`FormatId`](../../protos/interfaces/FormatId.md)
 
-Defined in: [src/utils/Track.ts:18](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L18)
+Defined in: [src/utils/Track.ts:18](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L18)
 
 #### Inherited from
 
@@ -32,9 +32,9 @@ Defined in: [src/utils/Track.ts:18](https://github.com/LuanRT/googlevideo/blob/e
 
 ### mimeType?
 
-> `optional` **mimeType**: `string`
+> `optional` **mimeType?**: `string`
 
-Defined in: [src/utils/Track.ts:19](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L19)
+Defined in: [src/utils/Track.ts:19](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L19)
 
 #### Inherited from
 
@@ -44,9 +44,9 @@ Defined in: [src/utils/Track.ts:19](https://github.com/LuanRT/googlevideo/blob/e
 
 ### endSegmentNum?
 
-> `optional` **endSegmentNum**: `number`
+> `optional` **endSegmentNum?**: `number`
 
-Defined in: [src/utils/Track.ts:20](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L20)
+Defined in: [src/utils/Track.ts:20](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L20)
 
 #### Inherited from
 
@@ -56,9 +56,9 @@ Defined in: [src/utils/Track.ts:20](https://github.com/LuanRT/googlevideo/blob/e
 
 ### endTimeTicks?
 
-> `optional` **endTimeTicks**: `number`
+> `optional` **endTimeTicks?**: `number`
 
-Defined in: [src/utils/Track.ts:21](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L21)
+Defined in: [src/utils/Track.ts:21](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L21)
 
 #### Inherited from
 
@@ -68,9 +68,9 @@ Defined in: [src/utils/Track.ts:21](https://github.com/LuanRT/googlevideo/blob/e
 
 ### endTimescale?
 
-> `optional` **endTimescale**: `number`
+> `optional` **endTimescale?**: `number`
 
-Defined in: [src/utils/Track.ts:22](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L22)
+Defined in: [src/utils/Track.ts:22](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L22)
 
 #### Inherited from
 
@@ -80,9 +80,9 @@ Defined in: [src/utils/Track.ts:22](https://github.com/LuanRT/googlevideo/blob/e
 
 ### targetDurationSec?
 
-> `optional` **targetDurationSec**: `number`
+> `optional` **targetDurationSec?**: `number`
 
-Defined in: [src/utils/Track.ts:23](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L23)
+Defined in: [src/utils/Track.ts:23](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L23)
 
 #### Inherited from
 
@@ -92,9 +92,9 @@ Defined in: [src/utils/Track.ts:23](https://github.com/LuanRT/googlevideo/blob/e
 
 ### bufferedRangeSummary?
 
-> `optional` **bufferedRangeSummary**: [`BufferedRangeSummary`](BufferedRangeSummary.md)
+> `optional` **bufferedRangeSummary?**: [`BufferedRangeSummary`](BufferedRangeSummary.md)
 
-Defined in: [src/utils/Track.ts:25](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L25)
+Defined in: [src/utils/Track.ts:25](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L25)
 
 #### Inherited from
 

@@ -4,4 +4,4 @@
 
 > **PlaybackAuthorization**: `MessageFns`\<[`PlaybackAuthorization`](../interfaces/PlaybackAuthorization.md)\>
 
-Defined in: [protos/generated/misc/common.ts:214](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/misc/common.ts#L214)
+Defined in: [protos/generated/misc/common.ts:220](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/misc/common.ts#L220)

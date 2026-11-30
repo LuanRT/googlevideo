@@ -2,7 +2,7 @@
 
 # Interface: SabrStreamConfig
 
-Defined in: [src/types/sabrStreamTypes.ts:15](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L15)
+Defined in: [src/types/sabrStreamTypes.ts:15](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L15)
 
 ## Properties
 
@@ -10,15 +10,15 @@ Defined in: [src/types/sabrStreamTypes.ts:15](https://github.com/LuanRT/googlevi
 
 > **videoId**: `string`
 
-Defined in: [src/types/sabrStreamTypes.ts:16](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L16)
+Defined in: [src/types/sabrStreamTypes.ts:16](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L16)
 
 ***
 
-### fetchFunction()?
+### fetchFunction?
 
-> `optional` **fetchFunction**: (`input`, `init?`) => `Promise`\<`Response`\>
+> `optional` **fetchFunction?**: (`input`, `init?`) => `Promise`\<`Response`\>
 
-Defined in: [src/types/sabrStreamTypes.ts:21](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L21)
+Defined in: [src/types/sabrStreamTypes.ts:21](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L21)
 
 Custom fetch implementation to use for HTTP requests.
 If not provided, the global `fetch` function will be used.
@@ -29,7 +29,7 @@ If not provided, the global `fetch` function will be used.
 
 ##### input
 
-`URL` | `RequestInfo`
+`URL` \| `RequestInfo`
 
 ##### init?
 
@@ -45,7 +45,7 @@ If not provided, the global `fetch` function will be used.
 
 > **serverAbrStreamingUrl**: `string`
 
-Defined in: [src/types/sabrStreamTypes.ts:22](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L22)
+Defined in: [src/types/sabrStreamTypes.ts:22](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L22)
 
 ***
 
@@ -53,15 +53,15 @@ Defined in: [src/types/sabrStreamTypes.ts:22](https://github.com/LuanRT/googlevi
 
 > **videoPlaybackUstreamerConfig**: `string`
 
-Defined in: [src/types/sabrStreamTypes.ts:23](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L23)
+Defined in: [src/types/sabrStreamTypes.ts:23](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L23)
 
 ***
 
 ### heartbeatParams?
 
-> `optional` **heartbeatParams**: [`HeartbeatParams`](HeartbeatParams.md)
+> `optional` **heartbeatParams?**: [`HeartbeatParams`](HeartbeatParams.md)
 
-Defined in: [src/types/sabrStreamTypes.ts:24](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L24)
+Defined in: [src/types/sabrStreamTypes.ts:24](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L24)
 
 ***
 
@@ -69,15 +69,15 @@ Defined in: [src/types/sabrStreamTypes.ts:24](https://github.com/LuanRT/googlevi
 
 > **clientInfo**: [`ClientInfo`](../../protos/interfaces/ClientInfo.md)
 
-Defined in: [src/types/sabrStreamTypes.ts:25](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L25)
+Defined in: [src/types/sabrStreamTypes.ts:25](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L25)
 
 ***
 
 ### poToken?
 
-> `optional` **poToken**: `string`
+> `optional` **poToken?**: `string`
 
-Defined in: [src/types/sabrStreamTypes.ts:30](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L30)
+Defined in: [src/types/sabrStreamTypes.ts:30](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L30)
 
 Proof of Origin token. It is recommended to use [SabrStreamCallbacks.onMintPoToken](SabrStreamCallbacks.md#onmintpotoken) instead,
 as the server may reject the provided token if it is expired or invalid.
@@ -88,23 +88,23 @@ as the server may reject the provided token if it is expired or invalid.
 
 > **formats**: [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md)[]
 
-Defined in: [src/types/sabrStreamTypes.ts:31](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L31)
+Defined in: [src/types/sabrStreamTypes.ts:31](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L31)
 
 ***
 
 ### callbacks?
 
-> `optional` **callbacks**: [`SabrStreamCallbacks`](SabrStreamCallbacks.md)
+> `optional` **callbacks?**: [`SabrStreamCallbacks`](SabrStreamCallbacks.md)
 
-Defined in: [src/types/sabrStreamTypes.ts:32](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L32)
+Defined in: [src/types/sabrStreamTypes.ts:32](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L32)
 
 ***
 
 ### stripDuplicateInit?
 
-> `optional` **stripDuplicateInit**: `boolean`
+> `optional` **stripDuplicateInit?**: `boolean`
 
-Defined in: [src/types/sabrStreamTypes.ts:37](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L37)
+Defined in: [src/types/sabrStreamTypes.ts:37](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L37)
 
 Whether to strip duplicate initialization headers (moov/EBML) from segments after the first one.
 
@@ -118,9 +118,9 @@ true
 
 ### videoHighWaterMark?
 
-> `optional` **videoHighWaterMark**: `number`
+> `optional` **videoHighWaterMark?**: `number`
 
-Defined in: [src/types/sabrStreamTypes.ts:42](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L42)
+Defined in: [src/types/sabrStreamTypes.ts:42](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L42)
 
 #### Default
 
@@ -132,9 +132,9 @@ Defined in: [src/types/sabrStreamTypes.ts:42](https://github.com/LuanRT/googlevi
 
 ### audioHighWaterMark?
 
-> `optional` **audioHighWaterMark**: `number`
+> `optional` **audioHighWaterMark?**: `number`
 
-Defined in: [src/types/sabrStreamTypes.ts:47](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L47)
+Defined in: [src/types/sabrStreamTypes.ts:47](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L47)
 
 #### Default
 

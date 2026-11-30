@@ -2,76 +2,76 @@
 
 # Interface: CuepointInfo
 
-Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:14](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint_info.ts#L14)
+Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:16](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint_info.ts#L16)
 
 ## Properties
 
 ### cuepoint?
 
-> `optional` **cuepoint**: [`Cuepoint`](Cuepoint.md)
+> `optional` **cuepoint?**: [`Cuepoint`](Cuepoint.md)
 
-Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:15](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint_info.ts#L15)
+Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:17](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint_info.ts#L17)
 
 ***
 
 ### trackType?
 
-> `optional` **trackType**: [`CuepointTrackType`](../enumerations/CuepointTrackType.md)
+> `optional` **trackType?**: [`CuepointTrackType`](../enumerations/CuepointTrackType.md)
 
-Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:16](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint_info.ts#L16)
+Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:18](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint_info.ts#L18)
 
 ***
 
 ### sequenceNumber?
 
-> `optional` **sequenceNumber**: `number`
+> `optional` **sequenceNumber?**: `number`
 
-Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:17](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint_info.ts#L17)
+Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:19](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint_info.ts#L19)
 
 ***
 
 ### timeRange?
 
-> `optional` **timeRange**: [`TimeRange`](TimeRange.md)
+> `optional` **timeRange?**: [`TimeRange`](TimeRange.md)
 
-Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:18](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint_info.ts#L18)
+Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:20](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint_info.ts#L20)
 
 ***
 
 ### tileContext?
 
-> `optional` **tileContext**: `string`
+> `optional` **tileContext?**: `string`
 
-Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:19](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint_info.ts#L19)
+Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:21](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint_info.ts#L21)
 
 ***
 
 ### unknownField6?
 
-> `optional` **unknownField6**: `number`
+> `optional` **unknownField6?**: `number`
 
-Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:20](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint_info.ts#L20)
+Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:22](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint_info.ts#L22)
 
 ***
 
 ### unknownField7?
 
-> `optional` **unknownField7**: `number`
+> `optional` **unknownField7?**: `number`
 
-Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:21](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint_info.ts#L21)
+Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:23](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint_info.ts#L23)
 
 ***
 
 ### opportunityId?
 
-> `optional` **opportunityId**: `string`
+> `optional` **opportunityId?**: `string`
 
-Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:22](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint_info.ts#L22)
+Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:24](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint_info.ts#L24)
 
 ***
 
 ### serializedPrefetchContext?
 
-> `optional` **serializedPrefetchContext**: `Uint8Array`\<`ArrayBufferLike`\>
+> `optional` **serializedPrefetchContext?**: `Uint8Array`\<`ArrayBufferLike`\>
 
-Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:23](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint_info.ts#L23)
+Defined in: [protos/generated/video\_streaming/cuepoint\_info.ts:25](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint_info.ts#L25)

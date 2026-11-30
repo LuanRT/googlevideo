@@ -2,23 +2,23 @@
 
 # Interface: OnesieInnertubeResponse
 
-Defined in: [protos/generated/video\_streaming/onesie\_innertube\_response.ts:14](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/onesie_innertube_response.ts#L14)
+Defined in: [protos/generated/video\_streaming/onesie\_innertube\_response.ts:16](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/onesie_innertube_response.ts#L16)
 
 ## Properties
 
 ### onesieProxyStatus?
 
-> `optional` **onesieProxyStatus**: [`OnesieProxyStatus`](../enumerations/OnesieProxyStatus.md)
+> `optional` **onesieProxyStatus?**: [`OnesieProxyStatus`](../enumerations/OnesieProxyStatus.md)
 
-Defined in: [protos/generated/video\_streaming/onesie\_innertube\_response.ts:15](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/onesie_innertube_response.ts#L15)
+Defined in: [protos/generated/video\_streaming/onesie\_innertube\_response.ts:17](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/onesie_innertube_response.ts#L17)
 
 ***
 
 ### httpStatus?
 
-> `optional` **httpStatus**: `number`
+> `optional` **httpStatus?**: `number`
 
-Defined in: [protos/generated/video\_streaming/onesie\_innertube\_response.ts:16](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/onesie_innertube_response.ts#L16)
+Defined in: [protos/generated/video\_streaming/onesie\_innertube\_response.ts:18](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/onesie_innertube_response.ts#L18)
 
 ***
 
@@ -26,12 +26,12 @@ Defined in: [protos/generated/video\_streaming/onesie\_innertube\_response.ts:16
 
 > **headers**: [`HttpHeader`](HttpHeader.md)[]
 
-Defined in: [protos/generated/video\_streaming/onesie\_innertube\_response.ts:17](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/onesie_innertube_response.ts#L17)
+Defined in: [protos/generated/video\_streaming/onesie\_innertube\_response.ts:19](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/onesie_innertube_response.ts#L19)
 
 ***
 
 ### body?
 
-> `optional` **body**: `Uint8Array`\<`ArrayBufferLike`\>
+> `optional` **body?**: `Uint8Array`\<`ArrayBufferLike`\>
 
-Defined in: [protos/generated/video\_streaming/onesie\_innertube\_response.ts:18](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/onesie_innertube_response.ts#L18)
+Defined in: [protos/generated/video\_streaming/onesie\_innertube\_response.ts:20](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/onesie_innertube_response.ts#L20)

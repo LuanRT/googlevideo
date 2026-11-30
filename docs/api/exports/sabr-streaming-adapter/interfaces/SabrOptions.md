@@ -2,15 +2,15 @@
 
 # Interface: SabrOptions
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:47](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L47)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:47](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L47)
 
 ## Properties
 
 ### enableCaching?
 
-> `optional` **enableCaching**: `boolean`
+> `optional` **enableCaching?**: `boolean`
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:52](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L52)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:52](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L52)
 
 Whether to enable caching of SABR segments.
 
@@ -24,9 +24,9 @@ true
 
 ### enableVerboseRequestLogging?
 
-> `optional` **enableVerboseRequestLogging**: `boolean`
+> `optional` **enableVerboseRequestLogging?**: `boolean`
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:58](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L58)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:58](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L58)
 
 Enables verbose logging of all SABR requests made by the player.
 @NOTE: `DEBUG` level logging must be enabled for this to take effect.
@@ -41,9 +41,9 @@ false
 
 ### maxCacheSizeMB?
 
-> `optional` **maxCacheSizeMB**: `number`
+> `optional` **maxCacheSizeMB?**: `number`
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:63](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L63)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:63](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L63)
 
 Maximum size of the segment cache in megabytes.
 
@@ -57,9 +57,9 @@ Maximum size of the segment cache in megabytes.
 
 ### maxCacheAgeSeconds?
 
-> `optional` **maxCacheAgeSeconds**: `number`
+> `optional` **maxCacheAgeSeconds?**: `number`
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:68](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L68)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:68](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L68)
 
 Maximum age of cached segments in seconds.
 
@@ -73,9 +73,9 @@ Maximum age of cached segments in seconds.
 
 ### playerAdapter?
 
-> `optional` **playerAdapter**: [`SabrPlayerAdapter`](SabrPlayerAdapter.md)
+> `optional` **playerAdapter?**: [`SabrPlayerAdapter`](SabrPlayerAdapter.md)
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:72](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L72)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:72](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L72)
 
 Player adapter to use for SABR streaming.
 
@@ -83,8 +83,8 @@ Player adapter to use for SABR streaming.
 
 ### clientInfo?
 
-> `optional` **clientInfo**: [`ClientInfo`](../../protos/interfaces/ClientInfo.md)
+> `optional` **clientInfo?**: [`ClientInfo`](../../protos/interfaces/ClientInfo.md)
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:76](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L76)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:76](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L76)
 
 Client information to send with SABR requests.

@@ -4,7 +4,7 @@
 
 > **chooseFormat**(`formats`, `formatOption`, `preferences`): [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md) \| `undefined`
 
-Defined in: [src/utils/formatUtils.ts:29](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/formatUtils.ts#L29)
+Defined in: [src/utils/formatUtils.ts:30](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/formatUtils.ts#L30)
 
 ## Parameters
 
@@ -14,7 +14,7 @@ Defined in: [src/utils/formatUtils.ts:29](https://github.com/LuanRT/googlevideo/
 
 ### formatOption
 
-`number` | [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md) | (`formats`) => [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md) \| `undefined` | `undefined`
+`number` \| [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md) \| ((`formats`) => [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md) \| `undefined`) \| `undefined`
 
 ### preferences
 

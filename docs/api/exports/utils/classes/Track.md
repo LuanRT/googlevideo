@@ -2,7 +2,7 @@
 
 # Class: Track
 
-Defined in: [src/utils/Track.ts:17](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L17)
+Defined in: [src/utils/Track.ts:17](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L17)
 
 ## Constructors
 
@@ -10,13 +10,13 @@ Defined in: [src/utils/Track.ts:17](https://github.com/LuanRT/googlevideo/blob/e
 
 > **new Track**(`type`): `Track`
 
-Defined in: [src/utils/Track.ts:30](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L30)
+Defined in: [src/utils/Track.ts:30](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L30)
 
 #### Parameters
 
 ##### type
 
-`"audio"` | `"video"`
+`"audio"` \| `"video"`
 
 #### Returns
 
@@ -26,49 +26,49 @@ Defined in: [src/utils/Track.ts:30](https://github.com/LuanRT/googlevideo/blob/e
 
 ### formatId?
 
-> `optional` **formatId**: [`FormatId`](../../protos/interfaces/FormatId.md)
+> `optional` **formatId?**: [`FormatId`](../../protos/interfaces/FormatId.md)
 
-Defined in: [src/utils/Track.ts:18](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L18)
+Defined in: [src/utils/Track.ts:18](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L18)
 
 ***
 
 ### mimeType?
 
-> `optional` **mimeType**: `string`
+> `optional` **mimeType?**: `string`
 
-Defined in: [src/utils/Track.ts:19](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L19)
+Defined in: [src/utils/Track.ts:19](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L19)
 
 ***
 
 ### endSegmentNum?
 
-> `optional` **endSegmentNum**: `number`
+> `optional` **endSegmentNum?**: `number`
 
-Defined in: [src/utils/Track.ts:20](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L20)
+Defined in: [src/utils/Track.ts:20](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L20)
 
 ***
 
 ### endTimeTicks?
 
-> `optional` **endTimeTicks**: `number`
+> `optional` **endTimeTicks?**: `number`
 
-Defined in: [src/utils/Track.ts:21](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L21)
+Defined in: [src/utils/Track.ts:21](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L21)
 
 ***
 
 ### endTimescale?
 
-> `optional` **endTimescale**: `number`
+> `optional` **endTimescale?**: `number`
 
-Defined in: [src/utils/Track.ts:22](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L22)
+Defined in: [src/utils/Track.ts:22](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L22)
 
 ***
 
 ### targetDurationSec?
 
-> `optional` **targetDurationSec**: `number`
+> `optional` **targetDurationSec?**: `number`
 
-Defined in: [src/utils/Track.ts:23](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L23)
+Defined in: [src/utils/Track.ts:23](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L23)
 
 ***
 
@@ -76,23 +76,23 @@ Defined in: [src/utils/Track.ts:23](https://github.com/LuanRT/googlevideo/blob/e
 
 > **trackedSegments**: `Map`\<`number`, [`CompletedSegment`](../../sabr-stream/interfaces/CompletedSegment.md)\>
 
-Defined in: [src/utils/Track.ts:24](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L24)
+Defined in: [src/utils/Track.ts:24](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L24)
 
 ***
 
 ### bufferedRangeSummary?
 
-> `optional` **bufferedRangeSummary**: [`BufferedRangeSummary`](../../sabr-stream/interfaces/BufferedRangeSummary.md)
+> `optional` **bufferedRangeSummary?**: [`BufferedRangeSummary`](../../sabr-stream/interfaces/BufferedRangeSummary.md)
 
-Defined in: [src/utils/Track.ts:25](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L25)
+Defined in: [src/utils/Track.ts:25](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L25)
 
 ***
 
 ### emsgSegmentMetadata?
 
-> `optional` **emsgSegmentMetadata**: `EmsgSegmentMetadata`
+> `optional` **emsgSegmentMetadata?**: `EmsgSegmentMetadata`
 
-Defined in: [src/utils/Track.ts:26](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L26)
+Defined in: [src/utils/Track.ts:26](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L26)
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: [src/utils/Track.ts:26](https://github.com/LuanRT/googlevideo/blob/e
 
 > `readonly` **type**: `"audio"` \| `"video"`
 
-Defined in: [src/utils/Track.ts:30](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L30)
+Defined in: [src/utils/Track.ts:30](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L30)
 
 ## Accessors
 
@@ -110,7 +110,7 @@ Defined in: [src/utils/Track.ts:30](https://github.com/LuanRT/googlevideo/blob/e
 
 > **get** **output**(): [`TrackOutput`](../../sabr-stream/interfaces/TrackOutput.md)
 
-Defined in: [src/utils/Track.ts:36](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L36)
+Defined in: [src/utils/Track.ts:36](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L36)
 
 ##### Returns
 
@@ -120,7 +120,7 @@ Defined in: [src/utils/Track.ts:36](https://github.com/LuanRT/googlevideo/blob/e
 
 > **set** **output**(`value`): `void`
 
-Defined in: [src/utils/Track.ts:32](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L32)
+Defined in: [src/utils/Track.ts:32](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L32)
 
 ##### Parameters
 
@@ -140,7 +140,7 @@ Defined in: [src/utils/Track.ts:32](https://github.com/LuanRT/googlevideo/blob/e
 
 > **get** **streamLocked**(): `boolean`
 
-Defined in: [src/utils/Track.ts:40](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L40)
+Defined in: [src/utils/Track.ts:40](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L40)
 
 ##### Returns
 
@@ -154,7 +154,7 @@ Defined in: [src/utils/Track.ts:40](https://github.com/LuanRT/googlevideo/blob/e
 
 > **get** **streamDesiredSize**(): `number`
 
-Defined in: [src/utils/Track.ts:44](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L44)
+Defined in: [src/utils/Track.ts:44](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L44)
 
 ##### Returns
 
@@ -168,7 +168,7 @@ Defined in: [src/utils/Track.ts:44](https://github.com/LuanRT/googlevideo/blob/e
 
 > **get** **streamController**(): `ReadableStreamDefaultController`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/utils/Track.ts:48](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L48)
+Defined in: [src/utils/Track.ts:48](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L48)
 
 ##### Returns
 
@@ -182,7 +182,7 @@ Defined in: [src/utils/Track.ts:48](https://github.com/LuanRT/googlevideo/blob/e
 
 > **get** **streamFull**(): `boolean`
 
-Defined in: [src/utils/Track.ts:52](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L52)
+Defined in: [src/utils/Track.ts:52](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L52)
 
 ##### Returns
 
@@ -196,7 +196,7 @@ Defined in: [src/utils/Track.ts:52](https://github.com/LuanRT/googlevideo/blob/e
 
 > **get** **endTimeMs**(): `number`
 
-Defined in: [src/utils/Track.ts:56](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L56)
+Defined in: [src/utils/Track.ts:56](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L56)
 
 ##### Returns
 
@@ -210,7 +210,7 @@ Defined in: [src/utils/Track.ts:56](https://github.com/LuanRT/googlevideo/blob/e
 
 > **get** **endOfStreamReached**(): `boolean`
 
-Defined in: [src/utils/Track.ts:61](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L61)
+Defined in: [src/utils/Track.ts:61](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L61)
 
 ##### Returns
 
@@ -224,7 +224,7 @@ Defined in: [src/utils/Track.ts:61](https://github.com/LuanRT/googlevideo/blob/e
 
 > **get** **latencyMs**(): `number` \| `undefined`
 
-Defined in: [src/utils/Track.ts:69](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L69)
+Defined in: [src/utils/Track.ts:69](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L69)
 
 ##### Returns
 
@@ -236,7 +236,7 @@ Defined in: [src/utils/Track.ts:69](https://github.com/LuanRT/googlevideo/blob/e
 
 > **update**(`state`): `void`
 
-Defined in: [src/utils/Track.ts:75](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L75)
+Defined in: [src/utils/Track.ts:75](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L75)
 
 #### Parameters
 
@@ -254,7 +254,7 @@ Defined in: [src/utils/Track.ts:75](https://github.com/LuanRT/googlevideo/blob/e
 
 > **snapshot**(): [`TrackState`](../../sabr-stream/interfaces/TrackState.md)
 
-Defined in: [src/utils/Track.ts:101](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L101)
+Defined in: [src/utils/Track.ts:101](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L101)
 
 #### Returns
 
@@ -266,7 +266,7 @@ Defined in: [src/utils/Track.ts:101](https://github.com/LuanRT/googlevideo/blob/
 
 > **recordCompletedSegment**(`info`, `emsgMetadata?`): `void`
 
-Defined in: [src/utils/Track.ts:114](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Track.ts#L114)
+Defined in: [src/utils/Track.ts:114](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Track.ts#L114)
 
 #### Parameters
 

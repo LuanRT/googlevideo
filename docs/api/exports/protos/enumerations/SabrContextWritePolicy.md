@@ -2,7 +2,7 @@
 
 # Enumeration: SabrContextWritePolicy
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:29](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_update.ts#L29)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:31](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_update.ts#L31)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:29](http
 
 > **UNSPECIFIED**: `0`
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:30](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_update.ts#L30)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:32](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_update.ts#L32)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:30](http
 
 > **OVERWRITE**: `1`
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:31](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_update.ts#L31)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:33](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_update.ts#L33)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:31](http
 
 > **KEEP\_EXISTING**: `2`
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:32](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_update.ts#L32)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:34](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_update.ts#L34)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:32](http
 
 > **UNRECOGNIZED**: `-1`
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:33](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_update.ts#L33)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:35](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_update.ts#L35)

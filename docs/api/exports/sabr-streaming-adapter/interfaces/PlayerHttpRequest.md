@@ -2,7 +2,7 @@
 
 # Interface: PlayerHttpRequest
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:87](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L87)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:87](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L87)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/types/sabrStreamingAdapterTypes.ts:87](https://github.com/LuanR
 
 > **url**: `string`
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:88](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L88)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:88](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L88)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/types/sabrStreamingAdapterTypes.ts:88](https://github.com/LuanR
 
 > **method**: `string`
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:89](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L89)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:89](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L89)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/types/sabrStreamingAdapterTypes.ts:89](https://github.com/LuanR
 
 > **headers**: `Record`\<`string`, `string`\>
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:90](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L90)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:90](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L90)
 
 ***
 
@@ -34,12 +34,12 @@ Defined in: [src/types/sabrStreamingAdapterTypes.ts:90](https://github.com/LuanR
 
 > **segment**: [`RequestSegment`](RequestSegment.md)
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:91](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L91)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:91](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L91)
 
 ***
 
 ### body?
 
-> `optional` **body**: `ArrayBuffer` \| `ArrayBufferView`\<`ArrayBufferLike`\> \| `null`
+> `optional` **body?**: `ArrayBuffer` \| `ArrayBufferView`\<`ArrayBufferLike`\> \| `null`
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:92](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L92)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:92](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L92)

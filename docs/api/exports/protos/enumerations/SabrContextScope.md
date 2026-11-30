@@ -2,7 +2,7 @@
 
 # Enumeration: SabrContextScope
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:20](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_update.ts#L20)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:22](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_update.ts#L22)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:20](http
 
 > **UNKNOWN**: `0`
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:21](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_update.ts#L21)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:23](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_update.ts#L23)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:21](http
 
 > **PLAYBACK**: `1`
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:22](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_update.ts#L22)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:24](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_update.ts#L24)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:22](http
 
 > **REQUEST**: `2`
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:23](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_update.ts#L23)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:25](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_update.ts#L25)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:23](http
 
 > **WATCH\_ENDPOINT**: `3`
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:24](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_update.ts#L24)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:26](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_update.ts#L26)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:24](http
 
 > **CONTENT\_ADS**: `4`
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:25](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_update.ts#L25)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:27](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_update.ts#L27)
 
 ***
 
@@ -50,4 +50,4 @@ Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:25](http
 
 > **UNRECOGNIZED**: `-1`
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:26](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_update.ts#L26)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_update.ts:28](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_update.ts#L28)

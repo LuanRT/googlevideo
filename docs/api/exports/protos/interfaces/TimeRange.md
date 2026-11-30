@@ -2,28 +2,28 @@
 
 # Interface: TimeRange
 
-Defined in: [protos/generated/video\_streaming/time\_range.ts:12](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/time_range.ts#L12)
+Defined in: [protos/generated/video\_streaming/time\_range.ts:14](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/time_range.ts#L14)
 
 ## Properties
 
 ### startTicks?
 
-> `optional` **startTicks**: `string`
+> `optional` **startTicks?**: `string`
 
-Defined in: [protos/generated/video\_streaming/time\_range.ts:13](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/time_range.ts#L13)
+Defined in: [protos/generated/video\_streaming/time\_range.ts:15](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/time_range.ts#L15)
 
 ***
 
 ### durationTicks?
 
-> `optional` **durationTicks**: `string`
+> `optional` **durationTicks?**: `string`
 
-Defined in: [protos/generated/video\_streaming/time\_range.ts:14](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/time_range.ts#L14)
+Defined in: [protos/generated/video\_streaming/time\_range.ts:16](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/time_range.ts#L16)
 
 ***
 
 ### timescale?
 
-> `optional` **timescale**: `number`
+> `optional` **timescale?**: `number`
 
-Defined in: [protos/generated/video\_streaming/time\_range.ts:15](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/time_range.ts#L15)
+Defined in: [protos/generated/video\_streaming/time\_range.ts:17](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/time_range.ts#L17)

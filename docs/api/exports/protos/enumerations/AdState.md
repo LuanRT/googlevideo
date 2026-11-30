@@ -2,7 +2,7 @@
 
 # Enumeration: AdState
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:26](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L26)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:28](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L28)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:26](https
 
 > **UNKNOWN**: `0`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:27](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L27)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:29](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L29)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:27](https
 
 > **TIMEOUT**: `1`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:28](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L28)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:30](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L30)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:28](https
 
 > **RATECONTROL**: `2`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:30](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L30)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:32](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L32)
 
 RATECONTROL - when /ad_break returns adThrottled=true
 
@@ -36,7 +36,7 @@ RATECONTROL - when /ad_break returns adThrottled=true
 
 > **RATECONTROL\_CLIENT**: `11`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:32](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L32)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:34](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L34)
 
 RATECONTROL_CLIENT - when the client itself throttles ad requests?
 
@@ -46,7 +46,7 @@ RATECONTROL_CLIENT - when the client itself throttles ad requests?
 
 > **SERVER\_ERROR**: `3`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:33](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L33)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:35](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L35)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:33](https
 
 > **DELETED**: `4`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:34](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L34)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:36](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L36)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:34](https
 
 > **WAITING**: `5`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:35](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L35)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:37](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L37)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:35](https
 
 > **READY**: `6`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:36](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L36)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:38](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L38)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:36](https
 
 > **SSDISABLED**: `7`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:37](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L37)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:39](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L39)
 
 ***
 
@@ -86,7 +86,7 @@ Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:37](https
 
 > **SSDISABLED\_USTREAMER**: `9`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:38](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L38)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:40](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L40)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:38](https
 
 > **SSDISABLED\_NO\_CONFIG**: `10`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:39](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L39)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:41](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L41)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:39](https
 
 > **NO\_DAI\_CONFIG\_RETURNED\_IN\_GAB**: `12`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:40](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L40)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:42](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L42)
 
 ***
 
@@ -110,7 +110,7 @@ Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:40](https
 
 > **INACTIVE**: `8`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:41](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L41)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:43](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L43)
 
 ***
 
@@ -118,7 +118,7 @@ Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:41](https
 
 > **CACHE\_MISS**: `13`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:42](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L42)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:44](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L44)
 
 ***
 
@@ -126,4 +126,4 @@ Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:42](https
 
 > **UNRECOGNIZED**: `-1`
 
-Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:43](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/ssap_playback_info.ts#L43)
+Defined in: [protos/generated/video\_streaming/ssap\_playback\_info.ts:45](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/ssap_playback_info.ts#L45)

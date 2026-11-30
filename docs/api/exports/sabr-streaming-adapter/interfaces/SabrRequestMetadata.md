@@ -2,15 +2,15 @@
 
 # Interface: SabrRequestMetadata
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:19](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L19)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:19](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L19)
 
 ## Properties
 
 ### byteRange?
 
-> `optional` **byteRange**: `object`
+> `optional` **byteRange?**: `object`
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:20](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L20)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:20](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L20)
 
 #### start
 
@@ -24,93 +24,93 @@ Defined in: [src/types/sabrStreamingAdapterTypes.ts:20](https://github.com/LuanR
 
 ### format?
 
-> `optional` **format**: [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md)
+> `optional` **format?**: [`SabrFormat`](../../../types/shared/interfaces/SabrFormat.md)
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:21](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L21)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:21](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L21)
 
 ***
 
 ### isInit?
 
-> `optional` **isInit**: `boolean`
+> `optional` **isInit?**: `boolean`
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:22](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L22)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:22](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L22)
 
 ***
 
 ### isUMP?
 
-> `optional` **isUMP**: `boolean`
+> `optional` **isUMP?**: `boolean`
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:23](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L23)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:23](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L23)
 
 ***
 
 ### isSABR?
 
-> `optional` **isSABR**: `boolean`
+> `optional` **isSABR?**: `boolean`
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:24](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L24)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:24](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L24)
 
 ***
 
 ### streamInfo?
 
-> `optional` **streamInfo**: `object`
+> `optional` **streamInfo?**: `object`
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:25](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L25)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:25](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L25)
 
 #### playbackCookie?
 
-> `optional` **playbackCookie**: [`PlaybackCookie`](../../protos/interfaces/PlaybackCookie.md)
+> `optional` **playbackCookie?**: [`PlaybackCookie`](../../protos/interfaces/PlaybackCookie.md)
 
 #### nextRequestPolicy?
 
-> `optional` **nextRequestPolicy**: [`NextRequestPolicy`](../../protos/interfaces/NextRequestPolicy.md)
+> `optional` **nextRequestPolicy?**: [`NextRequestPolicy`](../../protos/interfaces/NextRequestPolicy.md)
 
 #### formatInitMetadata?
 
-> `optional` **formatInitMetadata**: [`FormatInitializationMetadata`](../../protos/interfaces/FormatInitializationMetadata.md)[]
+> `optional` **formatInitMetadata?**: [`FormatInitializationMetadata`](../../protos/interfaces/FormatInitializationMetadata.md)[]
 
 #### streamProtectionStatus?
 
-> `optional` **streamProtectionStatus**: [`StreamProtectionStatus`](../../protos/interfaces/StreamProtectionStatus.md)
+> `optional` **streamProtectionStatus?**: [`StreamProtectionStatus`](../../protos/interfaces/StreamProtectionStatus.md)
 
 #### reloadPlaybackContext?
 
-> `optional` **reloadPlaybackContext**: [`ReloadPlaybackContext`](../../protos/interfaces/ReloadPlaybackContext.md)
+> `optional` **reloadPlaybackContext?**: [`ReloadPlaybackContext`](../../protos/interfaces/ReloadPlaybackContext.md)
 
 #### sabrContextSendingPolicy?
 
-> `optional` **sabrContextSendingPolicy**: [`SabrContextSendingPolicy`](../../protos/interfaces/SabrContextSendingPolicy.md)
+> `optional` **sabrContextSendingPolicy?**: [`SabrContextSendingPolicy`](../../protos/interfaces/SabrContextSendingPolicy.md)
 
 #### sabrContextUpdate?
 
-> `optional` **sabrContextUpdate**: [`SabrContextUpdate`](../../protos/interfaces/SabrContextUpdate.md)
+> `optional` **sabrContextUpdate?**: [`SabrContextUpdate`](../../protos/interfaces/SabrContextUpdate.md)
 
 #### snackbarMessage?
 
-> `optional` **snackbarMessage**: [`SnackbarMessage`](../../protos/interfaces/SnackbarMessage.md)
+> `optional` **snackbarMessage?**: [`SnackbarMessage`](../../protos/interfaces/SnackbarMessage.md)
 
 #### mediaHeader?
 
-> `optional` **mediaHeader**: [`MediaHeader`](../../protos/interfaces/MediaHeader.md)
+> `optional` **mediaHeader?**: [`MediaHeader`](../../protos/interfaces/MediaHeader.md)
 
 #### redirect?
 
-> `optional` **redirect**: [`SabrRedirect`](../../protos/interfaces/SabrRedirect.md)
+> `optional` **redirect?**: [`SabrRedirect`](../../protos/interfaces/SabrRedirect.md)
 
 ***
 
 ### error?
 
-> `optional` **error**: `object`
+> `optional` **error?**: `object`
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:37](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L37)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:37](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L37)
 
 #### sabrError?
 
-> `optional` **sabrError**: [`SabrError`](../../protos/interfaces/SabrError.md)
+> `optional` **sabrError?**: [`SabrError`](../../protos/interfaces/SabrError.md)
 
 ***
 
@@ -118,4 +118,4 @@ Defined in: [src/types/sabrStreamingAdapterTypes.ts:37](https://github.com/LuanR
 
 > **timestamp**: `number`
 
-Defined in: [src/types/sabrStreamingAdapterTypes.ts:40](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamingAdapterTypes.ts#L40)
+Defined in: [src/types/sabrStreamingAdapterTypes.ts:40](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamingAdapterTypes.ts#L40)

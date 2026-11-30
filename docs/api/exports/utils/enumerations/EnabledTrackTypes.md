@@ -2,7 +2,7 @@
 
 # Enumeration: EnabledTrackTypes
 
-Defined in: [src/utils/formatUtils.ts:8](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/formatUtils.ts#L8)
+Defined in: [src/utils/formatUtils.ts:9](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/formatUtils.ts#L9)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [src/utils/formatUtils.ts:8](https://github.com/LuanRT/googlevideo/b
 
 > **VIDEO\_AND\_AUDIO**: `0`
 
-Defined in: [src/utils/formatUtils.ts:9](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/formatUtils.ts#L9)
+Defined in: [src/utils/formatUtils.ts:10](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/formatUtils.ts#L10)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/utils/formatUtils.ts:9](https://github.com/LuanRT/googlevideo/b
 
 > **AUDIO\_ONLY**: `1`
 
-Defined in: [src/utils/formatUtils.ts:10](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/formatUtils.ts#L10)
+Defined in: [src/utils/formatUtils.ts:11](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/formatUtils.ts#L11)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [src/utils/formatUtils.ts:10](https://github.com/LuanRT/googlevideo/
 
 > **VIDEO\_ONLY**: `2`
 
-Defined in: [src/utils/formatUtils.ts:11](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/formatUtils.ts#L11)
+Defined in: [src/utils/formatUtils.ts:12](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/formatUtils.ts#L12)

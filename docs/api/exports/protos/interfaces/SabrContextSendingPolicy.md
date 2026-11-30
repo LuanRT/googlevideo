@@ -2,7 +2,7 @@
 
 # Interface: SabrContextSendingPolicy
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_sending\_policy.ts:12](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_sending_policy.ts#L12)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_sending\_policy.ts:14](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_sending_policy.ts#L14)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [protos/generated/video\_streaming/sabr\_context\_sending\_policy.ts
 
 > **startPolicy**: `number`[]
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_sending\_policy.ts:13](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_sending_policy.ts#L13)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_sending\_policy.ts:15](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_sending_policy.ts#L15)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [protos/generated/video\_streaming/sabr\_context\_sending\_policy.ts
 
 > **stopPolicy**: `number`[]
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_sending\_policy.ts:14](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_sending_policy.ts#L14)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_sending\_policy.ts:16](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_sending_policy.ts#L16)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [protos/generated/video\_streaming/sabr\_context\_sending\_policy.ts
 
 > **discardPolicy**: `number`[]
 
-Defined in: [protos/generated/video\_streaming/sabr\_context\_sending\_policy.ts:15](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/sabr_context_sending_policy.ts#L15)
+Defined in: [protos/generated/video\_streaming/sabr\_context\_sending\_policy.ts:17](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/sabr_context_sending_policy.ts#L17)

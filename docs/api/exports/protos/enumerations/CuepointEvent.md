@@ -2,7 +2,7 @@
 
 # Enumeration: CuepointEvent
 
-Defined in: [protos/generated/video\_streaming/cuepoint.ts:25](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint.ts#L25)
+Defined in: [protos/generated/video\_streaming/cuepoint.ts:27](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint.ts#L27)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [protos/generated/video\_streaming/cuepoint.ts:25](https://github.co
 
 > **UNKNOWN**: `0`
 
-Defined in: [protos/generated/video\_streaming/cuepoint.ts:26](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint.ts#L26)
+Defined in: [protos/generated/video\_streaming/cuepoint.ts:28](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint.ts#L28)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [protos/generated/video\_streaming/cuepoint.ts:26](https://github.co
 
 > **START**: `1`
 
-Defined in: [protos/generated/video\_streaming/cuepoint.ts:27](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint.ts#L27)
+Defined in: [protos/generated/video\_streaming/cuepoint.ts:29](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint.ts#L29)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [protos/generated/video\_streaming/cuepoint.ts:27](https://github.co
 
 > **CONTINUE**: `2`
 
-Defined in: [protos/generated/video\_streaming/cuepoint.ts:28](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint.ts#L28)
+Defined in: [protos/generated/video\_streaming/cuepoint.ts:30](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint.ts#L30)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [protos/generated/video\_streaming/cuepoint.ts:28](https://github.co
 
 > **STOP**: `3`
 
-Defined in: [protos/generated/video\_streaming/cuepoint.ts:29](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint.ts#L29)
+Defined in: [protos/generated/video\_streaming/cuepoint.ts:31](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint.ts#L31)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [protos/generated/video\_streaming/cuepoint.ts:29](https://github.co
 
 > **INSERTION**: `4`
 
-Defined in: [protos/generated/video\_streaming/cuepoint.ts:30](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint.ts#L30)
+Defined in: [protos/generated/video\_streaming/cuepoint.ts:32](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint.ts#L32)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [protos/generated/video\_streaming/cuepoint.ts:30](https://github.co
 
 > **PREDICT\_START**: `5`
 
-Defined in: [protos/generated/video\_streaming/cuepoint.ts:31](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint.ts#L31)
+Defined in: [protos/generated/video\_streaming/cuepoint.ts:33](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint.ts#L33)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [protos/generated/video\_streaming/cuepoint.ts:31](https://github.co
 
 > **PREFETCH**: `6`
 
-Defined in: [protos/generated/video\_streaming/cuepoint.ts:33](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint.ts#L33)
+Defined in: [protos/generated/video\_streaming/cuepoint.ts:35](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint.ts#L35)
 
 PREFETCH - @NOTE: A request to https://www.youtube.com/youtubei/v1/player/ad_break?prettyPrint=false is made to get the ads_config bytes
 
@@ -68,4 +68,4 @@ PREFETCH - @NOTE: A request to https://www.youtube.com/youtubei/v1/player/ad_bre
 
 > **UNRECOGNIZED**: `-1`
 
-Defined in: [protos/generated/video\_streaming/cuepoint.ts:34](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/cuepoint.ts#L34)
+Defined in: [protos/generated/video\_streaming/cuepoint.ts:36](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/cuepoint.ts#L36)

@@ -2,7 +2,7 @@
 
 # Interface: BufferedRangeSummary
 
-Defined in: [src/types/sabrStreamTypes.ts:252](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L252)
+Defined in: [src/types/sabrStreamTypes.ts:252](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L252)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/types/sabrStreamTypes.ts:252](https://github.com/LuanRT/googlev
 
 > **startTimeMs**: `number`
 
-Defined in: [src/types/sabrStreamTypes.ts:253](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L253)
+Defined in: [src/types/sabrStreamTypes.ts:253](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L253)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/types/sabrStreamTypes.ts:253](https://github.com/LuanRT/googlev
 
 > **durationMs**: `number`
 
-Defined in: [src/types/sabrStreamTypes.ts:254](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L254)
+Defined in: [src/types/sabrStreamTypes.ts:254](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L254)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/types/sabrStreamTypes.ts:254](https://github.com/LuanRT/googlev
 
 > **startSegmentIndex**: `number`
 
-Defined in: [src/types/sabrStreamTypes.ts:255](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L255)
+Defined in: [src/types/sabrStreamTypes.ts:255](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L255)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [src/types/sabrStreamTypes.ts:255](https://github.com/LuanRT/googlev
 
 > **endSegmentIndex**: `number`
 
-Defined in: [src/types/sabrStreamTypes.ts:256](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L256)
+Defined in: [src/types/sabrStreamTypes.ts:256](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L256)

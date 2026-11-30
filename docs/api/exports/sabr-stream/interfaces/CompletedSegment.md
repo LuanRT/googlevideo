@@ -2,7 +2,7 @@
 
 # Interface: CompletedSegment
 
-Defined in: [src/types/sabrStreamTypes.ts:236](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L236)
+Defined in: [src/types/sabrStreamTypes.ts:236](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L236)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/types/sabrStreamTypes.ts:236](https://github.com/LuanRT/googlev
 
 > **segmentNumber**: `number`
 
-Defined in: [src/types/sabrStreamTypes.ts:237](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L237)
+Defined in: [src/types/sabrStreamTypes.ts:237](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L237)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/types/sabrStreamTypes.ts:237](https://github.com/LuanRT/googlev
 
 > **durationMs**: `number`
 
-Defined in: [src/types/sabrStreamTypes.ts:238](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L238)
+Defined in: [src/types/sabrStreamTypes.ts:238](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L238)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/types/sabrStreamTypes.ts:238](https://github.com/LuanRT/googlev
 
 > **startTimeMs**: `number`
 
-Defined in: [src/types/sabrStreamTypes.ts:239](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L239)
+Defined in: [src/types/sabrStreamTypes.ts:239](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L239)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/types/sabrStreamTypes.ts:239](https://github.com/LuanRT/googlev
 
 > **endTimeMs**: `number`
 
-Defined in: [src/types/sabrStreamTypes.ts:240](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L240)
+Defined in: [src/types/sabrStreamTypes.ts:240](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L240)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [src/types/sabrStreamTypes.ts:240](https://github.com/LuanRT/googlev
 
 > **mediaHeader**: [`MediaHeader`](../../protos/interfaces/MediaHeader.md)
 
-Defined in: [src/types/sabrStreamTypes.ts:241](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L241)
+Defined in: [src/types/sabrStreamTypes.ts:241](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L241)

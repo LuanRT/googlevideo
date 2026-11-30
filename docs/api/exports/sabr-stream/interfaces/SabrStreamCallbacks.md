@@ -2,15 +2,15 @@
 
 # Interface: SabrStreamCallbacks
 
-Defined in: [src/types/sabrStreamTypes.ts:50](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L50)
+Defined in: [src/types/sabrStreamTypes.ts:50](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L50)
 
 ## Properties
 
-### onCheckHeartbeat()?
+### onCheckHeartbeat?
 
-> `optional` **onCheckHeartbeat**: (`innertubeRequestBody`) => `Promise`\<[`HeartbeatResponse`](HeartbeatResponse.md)\>
+> `optional` **onCheckHeartbeat?**: (`innertubeRequestBody`) => `Promise`\<[`HeartbeatResponse`](HeartbeatResponse.md)\>
 
-Defined in: [src/types/sabrStreamTypes.ts:51](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L51)
+Defined in: [src/types/sabrStreamTypes.ts:51](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L51)
 
 #### Parameters
 
@@ -24,11 +24,11 @@ Defined in: [src/types/sabrStreamTypes.ts:51](https://github.com/LuanRT/googlevi
 
 ***
 
-### onReloadPlayerResponse()?
+### onReloadPlayerResponse?
 
-> `optional` **onReloadPlayerResponse**: (`context?`) => `Promise`\<[`ReloadResponse`](ReloadResponse.md)\>
+> `optional` **onReloadPlayerResponse?**: (`context?`) => `Promise`\<[`ReloadResponse`](ReloadResponse.md)\>
 
-Defined in: [src/types/sabrStreamTypes.ts:52](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L52)
+Defined in: [src/types/sabrStreamTypes.ts:52](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L52)
 
 #### Parameters
 
@@ -42,11 +42,11 @@ Defined in: [src/types/sabrStreamTypes.ts:52](https://github.com/LuanRT/googlevi
 
 ***
 
-### onMintPoToken()?
+### onMintPoToken?
 
-> `optional` **onMintPoToken**: () => `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
+> `optional` **onMintPoToken?**: () => `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/types/sabrStreamTypes.ts:53](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L53)
+Defined in: [src/types/sabrStreamTypes.ts:53](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L53)
 
 #### Returns
 

@@ -2,7 +2,7 @@
 
 # Enumeration: LogLevel
 
-Defined in: [src/utils/Logger.ts:1](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Logger.ts#L1)
+Defined in: [src/utils/Logger.ts:1](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Logger.ts#L1)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [src/utils/Logger.ts:1](https://github.com/LuanRT/googlevideo/blob/e
 
 > **NONE**: `0`
 
-Defined in: [src/utils/Logger.ts:2](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Logger.ts#L2)
+Defined in: [src/utils/Logger.ts:2](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Logger.ts#L2)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/utils/Logger.ts:2](https://github.com/LuanRT/googlevideo/blob/e
 
 > **ERROR**: `1`
 
-Defined in: [src/utils/Logger.ts:3](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Logger.ts#L3)
+Defined in: [src/utils/Logger.ts:3](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Logger.ts#L3)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/utils/Logger.ts:3](https://github.com/LuanRT/googlevideo/blob/e
 
 > **WARN**: `2`
 
-Defined in: [src/utils/Logger.ts:4](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Logger.ts#L4)
+Defined in: [src/utils/Logger.ts:4](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Logger.ts#L4)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/utils/Logger.ts:4](https://github.com/LuanRT/googlevideo/blob/e
 
 > **INFO**: `3`
 
-Defined in: [src/utils/Logger.ts:5](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Logger.ts#L5)
+Defined in: [src/utils/Logger.ts:5](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Logger.ts#L5)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/utils/Logger.ts:5](https://github.com/LuanRT/googlevideo/blob/e
 
 > **DEBUG**: `4`
 
-Defined in: [src/utils/Logger.ts:6](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Logger.ts#L6)
+Defined in: [src/utils/Logger.ts:6](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Logger.ts#L6)
 
 ***
 
@@ -50,4 +50,4 @@ Defined in: [src/utils/Logger.ts:6](https://github.com/LuanRT/googlevideo/blob/e
 
 > **ALL**: `99`
 
-Defined in: [src/utils/Logger.ts:7](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/Logger.ts#L7)
+Defined in: [src/utils/Logger.ts:7](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/Logger.ts#L7)

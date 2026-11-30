@@ -2,7 +2,7 @@
 
 # Class: RequestMetadataManager
 
-Defined in: [src/utils/RequestMetadataManager.ts:6](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/RequestMetadataManager.ts#L6)
+Defined in: [src/utils/RequestMetadataManager.ts:6](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/RequestMetadataManager.ts#L6)
 
 Manages request metadata objects.
 
@@ -12,7 +12,7 @@ Manages request metadata objects.
 
 > **new RequestMetadataManager**(): `RequestMetadataManager`
 
-Defined in: [src/utils/RequestMetadataManager.ts:12](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/RequestMetadataManager.ts#L12)
+Defined in: [src/utils/RequestMetadataManager.ts:12](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/RequestMetadataManager.ts#L12)
 
 #### Returns
 
@@ -24,15 +24,15 @@ Defined in: [src/utils/RequestMetadataManager.ts:12](https://github.com/LuanRT/g
 
 > **metadataMap**: `Map`\<`string`, [`SabrRequestMetadata`](../../sabr-streaming-adapter/interfaces/SabrRequestMetadata.md)\>
 
-Defined in: [src/utils/RequestMetadataManager.ts:7](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/RequestMetadataManager.ts#L7)
+Defined in: [src/utils/RequestMetadataManager.ts:7](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/RequestMetadataManager.ts#L7)
 
 ## Methods
 
 ### getRequestMetadata()
 
-> **getRequestMetadata**(`url`, `del`): [`SabrRequestMetadata`](../../sabr-streaming-adapter/interfaces/SabrRequestMetadata.md) \| `undefined`
+> **getRequestMetadata**(`url`, `del?`): [`SabrRequestMetadata`](../../sabr-streaming-adapter/interfaces/SabrRequestMetadata.md) \| `undefined`
 
-Defined in: [src/utils/RequestMetadataManager.ts:17](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/RequestMetadataManager.ts#L17)
+Defined in: [src/utils/RequestMetadataManager.ts:17](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/RequestMetadataManager.ts#L17)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [src/utils/RequestMetadataManager.ts:17](https://github.com/LuanRT/g
 
 `string`
 
-##### del
+##### del?
 
 `boolean` = `false`
 
@@ -54,7 +54,7 @@ Defined in: [src/utils/RequestMetadataManager.ts:17](https://github.com/LuanRT/g
 
 > **setRequestMetadata**(`url`, `context`): `void`
 
-Defined in: [src/utils/RequestMetadataManager.ts:37](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/RequestMetadataManager.ts#L37)
+Defined in: [src/utils/RequestMetadataManager.ts:37](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/RequestMetadataManager.ts#L37)
 
 #### Parameters
 

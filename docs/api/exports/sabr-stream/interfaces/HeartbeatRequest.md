@@ -2,40 +2,40 @@
 
 # Interface: HeartbeatRequest
 
-Defined in: [src/types/sabrStreamTypes.ts:77](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L77)
+Defined in: [src/types/sabrStreamTypes.ts:77](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L77)
 
 ## Properties
 
 ### heartbeatRequestParams?
 
-> `optional` **heartbeatRequestParams**: `object`
+> `optional` **heartbeatRequestParams?**: `object`
 
-Defined in: [src/types/sabrStreamTypes.ts:78](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L78)
+Defined in: [src/types/sabrStreamTypes.ts:78](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L78)
 
 #### heartbeatChecks?
 
-> `optional` **heartbeatChecks**: (`"HEARTBEAT_CHECK_TYPE_UNKNOWN"` \| `"HEARTBEAT_CHECK_TYPE_LIVE_STREAM_STATUS"` \| `"HEARTBEAT_CHECK_TYPE_YPC"` \| `"HEARTBEAT_CHECK_TYPE_UNPLUGGED"`)[]
+> `optional` **heartbeatChecks?**: (`"HEARTBEAT_CHECK_TYPE_UNKNOWN"` \| `"HEARTBEAT_CHECK_TYPE_LIVE_STREAM_STATUS"` \| `"HEARTBEAT_CHECK_TYPE_YPC"` \| `"HEARTBEAT_CHECK_TYPE_UNPLUGGED"`)[]
 
 ***
 
 ### heartbeatServerData?
 
-> `optional` **heartbeatServerData**: `string`
+> `optional` **heartbeatServerData?**: `string`
 
-Defined in: [src/types/sabrStreamTypes.ts:86](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L86)
+Defined in: [src/types/sabrStreamTypes.ts:86](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L86)
 
 ***
 
 ### heartbeatToken?
 
-> `optional` **heartbeatToken**: `string`
+> `optional` **heartbeatToken?**: `string`
 
-Defined in: [src/types/sabrStreamTypes.ts:87](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L87)
+Defined in: [src/types/sabrStreamTypes.ts:87](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L87)
 
 ***
 
 ### videoId?
 
-> `optional` **videoId**: `string`
+> `optional` **videoId?**: `string`
 
-Defined in: [src/types/sabrStreamTypes.ts:88](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L88)
+Defined in: [src/types/sabrStreamTypes.ts:88](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L88)

@@ -2,36 +2,36 @@
 
 # Interface: AudioFormatCapability
 
-Defined in: [protos/generated/video\_streaming/media\_capabilities.ts:33](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/media_capabilities.ts#L33)
+Defined in: [protos/generated/video\_streaming/media\_capabilities.ts:35](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/media_capabilities.ts#L35)
 
 ## Properties
 
 ### audioCodec?
 
-> `optional` **audioCodec**: `number`
+> `optional` **audioCodec?**: `number`
 
-Defined in: [protos/generated/video\_streaming/media\_capabilities.ts:34](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/media_capabilities.ts#L34)
+Defined in: [protos/generated/video\_streaming/media\_capabilities.ts:36](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/media_capabilities.ts#L36)
 
 ***
 
 ### numChannels?
 
-> `optional` **numChannels**: `number`
+> `optional` **numChannels?**: `number`
 
-Defined in: [protos/generated/video\_streaming/media\_capabilities.ts:35](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/media_capabilities.ts#L35)
+Defined in: [protos/generated/video\_streaming/media\_capabilities.ts:37](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/media_capabilities.ts#L37)
 
 ***
 
 ### maxBitrateBps?
 
-> `optional` **maxBitrateBps**: `number`
+> `optional` **maxBitrateBps?**: `number`
 
-Defined in: [protos/generated/video\_streaming/media\_capabilities.ts:36](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/media_capabilities.ts#L36)
+Defined in: [protos/generated/video\_streaming/media\_capabilities.ts:38](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/media_capabilities.ts#L38)
 
 ***
 
 ### spatialCapabilityBitmask?
 
-> `optional` **spatialCapabilityBitmask**: `number`
+> `optional` **spatialCapabilityBitmask?**: `number`
 
-Defined in: [protos/generated/video\_streaming/media\_capabilities.ts:37](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/protos/generated/video_streaming/media_capabilities.ts#L37)
+Defined in: [protos/generated/video\_streaming/media\_capabilities.ts:39](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/protos/generated/video_streaming/media_capabilities.ts#L39)

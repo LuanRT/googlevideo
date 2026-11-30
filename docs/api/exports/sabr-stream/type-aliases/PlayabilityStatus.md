@@ -4,4 +4,4 @@
 
 > **PlayabilityStatus** = `"OK"` \| `"ERROR"` \| `"UNPLAYABLE"` \| `"LOGIN_REQUIRED"` \| `"CONTENT_CHECK_REQUIRED"` \| `"AGE_CHECK_REQUIRED"` \| `"LIVE_STREAM_OFFLINE"` \| `"FULLSCREEN_ONLY"` \| `"GL_PLAYBACK_REQUIRED"` \| `"AGE_VERIFICATION_REQUIRED"`
 
-Defined in: [src/types/sabrStreamTypes.ts:91](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/types/sabrStreamTypes.ts#L91)
+Defined in: [src/types/sabrStreamTypes.ts:91](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/types/sabrStreamTypes.ts#L91)

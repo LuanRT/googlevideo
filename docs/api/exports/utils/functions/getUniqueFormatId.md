@@ -4,7 +4,7 @@
 
 > **getUniqueFormatId**(`format`): `string`
 
-Defined in: [src/utils/formatUtils.ts:219](https://github.com/LuanRT/googlevideo/blob/ea3179379410422390a41f237ef950f38869c4cf/src/utils/formatUtils.ts#L219)
+Defined in: [src/utils/formatUtils.ts:246](https://github.com/LuanRT/googlevideo/blob/3909ef1bba9c1df15bc15cf67c91662252061acf/src/utils/formatUtils.ts#L246)
 
 Generates a unique format ID based on the SabrFormat properties.
 
