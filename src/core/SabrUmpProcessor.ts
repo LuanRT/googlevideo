@@ -78,6 +78,7 @@ export class SabrUmpProcessor {
   ) {
     this.umpReader = new UmpReader({
       onPart: (type, data) => {
+        if (this.returnData) return;
         const part: Part = { type, size: data.getLength(), data };
         const handler = this.umpPartHandlers.get(part.type);
         const result = handler?.(part);

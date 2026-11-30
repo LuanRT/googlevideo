@@ -11,7 +11,7 @@
   "dependencies": {
     "bgutils-js": "^4.0.3",
     "googlevideo": "file:../..",
-    "shaka-player": "^4.16.2",
+    "shaka-player": "^5.3.6",
     "youtubei.js": "^18.2.0"
   },
   "devDependencies": {
