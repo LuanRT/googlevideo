@@ -5,13 +5,47 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SABR Shaka Player Example</title>
     <style>
-      body { font-family: sans-serif; background-color: #181818; color: #fff; margin: 0; padding: 2rem; }
-      #video-container { max-width: 800px; margin: 2rem auto; }
-      video { width: 100%; height: auto; background-color: #000; aspect-ratio: 16 / 9; }
-      .controls { max-width: 800px; margin: 0 auto 1rem; display: flex; gap: 0.5rem; }
-      input { flex-grow: 1; padding: 0.5rem; }
-      button { padding: 0.5rem 1rem; }
+      * { box-sizing: border-box; }
+      body {
+        font-family: sans-serif;
+        background-color: #181818;
+        color: #fff;
+        margin: 0;
+        overflow-x: hidden;
+        padding: clamp(0.75rem, 3vw, 2rem);
+        min-width: 0;
+      }
+      #video-container {
+        width: 100%;
+        max-width: 1200px;
+        margin: clamp(1rem, 3vw, 2rem) auto;
+      }
+      video {
+        display: block;
+        width: 100%;
+        height: auto;
+        background-color: #000;
+        aspect-ratio: 16 / 9;
+        object-fit: contain;
+      }
+      .controls {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto 1rem;
+        display: flex;
+        gap: 0.5rem;
+      }
+      input { min-width: 0; flex: 1 1 auto; padding: 0.65rem; }
+      button { flex: 0 0 auto; padding: 0.65rem 1rem; }
       #status { text-align: center; margin-top: 1rem; }
+
+      @media (max-width: 600px) {
+        body { padding: 0.75rem; }
+        .controls { flex-direction: column; }
+        input, button { width: 100%; }
+        button { min-height: 44px; }
+        #video-container { margin: 0.75rem auto; }
+      }
     </style>
   </head>
   <body>

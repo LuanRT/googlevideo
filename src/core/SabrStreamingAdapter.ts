@@ -3,6 +3,7 @@ import { CacheManager } from '../utils/CacheManager.js';
 import { RequestMetadataManager } from '../utils/RequestMetadataManager.js';
 import { parseRangeHeader } from '../utils/urlUtils.js';
 import { base64ToU8 } from '../utils/uint8arrayUtils.js';
+import { ticksToMs } from '../utils/mediaTimeUtils.js';
 
 import {
   MAX_INT32_VALUE,
@@ -353,9 +354,12 @@ export class SabrStreamingAdapter {
         playerTimeMs: Math.round((request.segment.getStartTime() ?? this.lastPlayerTimeSecs) * 1000).toString(),
         clientViewportIsFlexible: false,
         bandwidthEstimate: Math.round(this.playerAdapter.getBandwidthEstimate() || 0).toString(),
-        drcEnabled: currentFormat?.isDrc ?? false,
+        drcEnabled: currentFormat?.isVb ? false : currentFormat?.isDrc ?? false,
         enabledTrackTypesBitfield: currentFormat.width ? EnabledTrackTypes.VIDEO_ONLY : EnabledTrackTypes.AUDIO_ONLY,
-        audioTrackId: currentFormat.audioTrackId
+        audioTrackId: currentFormat.audioTrackId,
+        supportsChangeType: false,
+        enableVoiceBoost: currentFormat?.isVb,
+        visibility: 2
       },
       bufferedRanges: [],
       initializationFormatIds: [],
@@ -448,7 +452,7 @@ export class SabrStreamingAdapter {
   private createPartialBufferRange(initializedFormat?: InitializedFormat): BufferedRange | null {
     if (!initializedFormat?.lastSegmentMetadata) return null;
 
-    const { formatId, startSequenceNumber, timescale, durationMs, endSequenceNumber } =
+    const { formatId, startSequenceNumber, durationMs, endSequenceNumber } =
       initializedFormat.lastSegmentMetadata;
 
     return {
@@ -458,7 +462,7 @@ export class SabrStreamingAdapter {
       startTimeMs: '0',
       endSegmentIndex: endSequenceNumber,
       timeRange: {
-        timescale,
+        timescale: 1000,
         startTicks: '0',
         durationTicks: durationMs
       }
@@ -583,7 +587,7 @@ export class SabrStreamingAdapter {
         startSequenceNumber: streamInfo.mediaHeader.segmentNum || 1,
         endSequenceNumber: streamInfo.mediaHeader.segmentNum || 1,
         startTimeMs: streamInfo.mediaHeader.startMs || '0',
-        durationMs: streamInfo.mediaHeader.durationMs || '0',
+        durationMs: streamInfo.mediaHeader.durationMs || ticksToMs(parseInt(streamInfo.mediaHeader.timeRange?.durationTicks || '0'), streamInfo.mediaHeader.timeRange?.timescale || 1000, Math.ceil).toString(),
         timescale: streamInfo.mediaHeader.timeRange?.timescale || 1000
       };
 
