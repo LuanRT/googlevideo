@@ -21,23 +21,17 @@ export interface BufferedRange {
   endSegmentIndex?: number | undefined;
   timeRange?: TimeRange | undefined;
   field9?: BufferedRange_UnknownMessage1 | undefined;
-  field11?: BufferedRange_UnknownMessage2 | undefined;
-  field12?: BufferedRange_UnknownMessage2 | undefined;
+  field11?: TimeRange | undefined;
+  field12?: TimeRange | undefined;
 }
 
 export interface BufferedRange_UnknownMessage1 {
-  field1: BufferedRange_UnknownMessage1_UnknownInnerMessage[];
+  adInfo: BufferedRange_UnknownMessage1_AdInfo[];
 }
 
-export interface BufferedRange_UnknownMessage1_UnknownInnerMessage {
+export interface BufferedRange_UnknownMessage1_AdInfo {
   videoId?: string | undefined;
   lmt?: string | undefined;
-}
-
-export interface BufferedRange_UnknownMessage2 {
-  field1?: number | undefined;
-  field2?: number | undefined;
-  field3?: number | undefined;
 }
 
 function createBaseBufferedRange(): BufferedRange {
@@ -78,10 +72,10 @@ export const BufferedRange: MessageFns<BufferedRange> = {
       BufferedRange_UnknownMessage1.encode(message.field9, writer.uint32(74).fork()).join();
     }
     if (message.field11 !== undefined) {
-      BufferedRange_UnknownMessage2.encode(message.field11, writer.uint32(90).fork()).join();
+      TimeRange.encode(message.field11, writer.uint32(90).fork()).join();
     }
     if (message.field12 !== undefined) {
-      BufferedRange_UnknownMessage2.encode(message.field12, writer.uint32(98).fork()).join();
+      TimeRange.encode(message.field12, writer.uint32(98).fork()).join();
     }
     return writer;
   },
@@ -160,7 +154,7 @@ export const BufferedRange: MessageFns<BufferedRange> = {
               break;
             }
 
-            message.field11 = BufferedRange_UnknownMessage2.decode(reader, reader.uint32());
+            message.field11 = TimeRange.decode(reader, reader.uint32());
             continue;
           }
           case 12: {
@@ -168,7 +162,7 @@ export const BufferedRange: MessageFns<BufferedRange> = {
               break;
             }
 
-            message.field12 = BufferedRange_UnknownMessage2.decode(reader, reader.uint32());
+            message.field12 = TimeRange.decode(reader, reader.uint32());
             continue;
           }
         }
@@ -185,13 +179,13 @@ export const BufferedRange: MessageFns<BufferedRange> = {
 };
 
 function createBaseBufferedRange_UnknownMessage1(): BufferedRange_UnknownMessage1 {
-  return { field1: [] };
+  return { adInfo: [] };
 }
 
 export const BufferedRange_UnknownMessage1: MessageFns<BufferedRange_UnknownMessage1> = {
   encode(message: BufferedRange_UnknownMessage1, writer: BinaryWriter = new BinaryWriter()): BinaryWriter {
-    for (const v of message.field1) {
-      BufferedRange_UnknownMessage1_UnknownInnerMessage.encode(v!, writer.uint32(10).fork()).join();
+    for (const v of message.adInfo) {
+      BufferedRange_UnknownMessage1_AdInfo.encode(v!, writer.uint32(10).fork()).join();
     }
     return writer;
   },
@@ -214,7 +208,7 @@ export const BufferedRange_UnknownMessage1: MessageFns<BufferedRange_UnknownMess
               break;
             }
 
-            message.field1.push(BufferedRange_UnknownMessage1_UnknownInnerMessage.decode(reader, reader.uint32()));
+            message.adInfo.push(BufferedRange_UnknownMessage1_AdInfo.decode(reader, reader.uint32()));
             continue;
           }
         }
@@ -230,17 +224,12 @@ export const BufferedRange_UnknownMessage1: MessageFns<BufferedRange_UnknownMess
   },
 };
 
-function createBaseBufferedRange_UnknownMessage1_UnknownInnerMessage(): BufferedRange_UnknownMessage1_UnknownInnerMessage {
+function createBaseBufferedRange_UnknownMessage1_AdInfo(): BufferedRange_UnknownMessage1_AdInfo {
   return { videoId: undefined, lmt: undefined };
 }
 
-export const BufferedRange_UnknownMessage1_UnknownInnerMessage: MessageFns<
-  BufferedRange_UnknownMessage1_UnknownInnerMessage
-> = {
-  encode(
-    message: BufferedRange_UnknownMessage1_UnknownInnerMessage,
-    writer: BinaryWriter = new BinaryWriter(),
-  ): BinaryWriter {
+export const BufferedRange_UnknownMessage1_AdInfo: MessageFns<BufferedRange_UnknownMessage1_AdInfo> = {
+  encode(message: BufferedRange_UnknownMessage1_AdInfo, writer: BinaryWriter = new BinaryWriter()): BinaryWriter {
     if (message.videoId !== undefined) {
       writer.uint32(10).string(message.videoId);
     }
@@ -250,7 +239,7 @@ export const BufferedRange_UnknownMessage1_UnknownInnerMessage: MessageFns<
     return writer;
   },
 
-  decode(input: BinaryReader | Uint8Array, length?: number): BufferedRange_UnknownMessage1_UnknownInnerMessage {
+  decode(input: BinaryReader | Uint8Array, length?: number): BufferedRange_UnknownMessage1_AdInfo {
     const reader = input instanceof BinaryReader ? input : new BinaryReader(input);
     const previousRecursionDepth = (reader as any).__tsProtoDecodeDepth ?? 0;
     if (previousRecursionDepth >= 100) {
@@ -259,7 +248,7 @@ export const BufferedRange_UnknownMessage1_UnknownInnerMessage: MessageFns<
     (reader as any).__tsProtoDecodeDepth = previousRecursionDepth + 1;
     try {
       const end = length === undefined ? reader.len : reader.pos + length;
-      const message = createBaseBufferedRange_UnknownMessage1_UnknownInnerMessage();
+      const message = createBaseBufferedRange_UnknownMessage1_AdInfo();
       while (reader.pos < end) {
         const tag = reader.uint32();
         switch (tag >>> 3) {
@@ -277,74 +266,6 @@ export const BufferedRange_UnknownMessage1_UnknownInnerMessage: MessageFns<
             }
 
             message.lmt = reader.uint64().toString();
-            continue;
-          }
-        }
-        if ((tag & 7) === 4 || tag === 0) {
-          break;
-        }
-        reader.skip(tag & 7);
-      }
-      return message;
-    } finally {
-      (reader as any).__tsProtoDecodeDepth = previousRecursionDepth;
-    }
-  },
-};
-
-function createBaseBufferedRange_UnknownMessage2(): BufferedRange_UnknownMessage2 {
-  return { field1: undefined, field2: undefined, field3: undefined };
-}
-
-export const BufferedRange_UnknownMessage2: MessageFns<BufferedRange_UnknownMessage2> = {
-  encode(message: BufferedRange_UnknownMessage2, writer: BinaryWriter = new BinaryWriter()): BinaryWriter {
-    if (message.field1 !== undefined) {
-      writer.uint32(8).int32(message.field1);
-    }
-    if (message.field2 !== undefined) {
-      writer.uint32(16).int32(message.field2);
-    }
-    if (message.field3 !== undefined) {
-      writer.uint32(24).int32(message.field3);
-    }
-    return writer;
-  },
-
-  decode(input: BinaryReader | Uint8Array, length?: number): BufferedRange_UnknownMessage2 {
-    const reader = input instanceof BinaryReader ? input : new BinaryReader(input);
-    const previousRecursionDepth = (reader as any).__tsProtoDecodeDepth ?? 0;
-    if (previousRecursionDepth >= 100) {
-      throw new globalThis.Error("protobuf decode recursion limit exceeded");
-    }
-    (reader as any).__tsProtoDecodeDepth = previousRecursionDepth + 1;
-    try {
-      const end = length === undefined ? reader.len : reader.pos + length;
-      const message = createBaseBufferedRange_UnknownMessage2();
-      while (reader.pos < end) {
-        const tag = reader.uint32();
-        switch (tag >>> 3) {
-          case 1: {
-            if (tag !== 8) {
-              break;
-            }
-
-            message.field1 = reader.int32();
-            continue;
-          }
-          case 2: {
-            if (tag !== 16) {
-              break;
-            }
-
-            message.field2 = reader.int32();
-            continue;
-          }
-          case 3: {
-            if (tag !== 24) {
-              break;
-            }
-
-            message.field3 = reader.int32();
             continue;
           }
         }
