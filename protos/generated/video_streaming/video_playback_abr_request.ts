@@ -26,9 +26,7 @@ export interface VideoPlaybackAbrRequest {
     | Uint8Array
     | undefined;
   /** @NOTE: If a request is aborted mid-segment, this is used to indicate from where in that segment to continue. */
-  partialSegment?:
-    | PartialSegment
-    | undefined;
+  partialSegments: PartialSegment[];
   /** @NOTE: This is the same as preferred_audio_format_ids (pai) on onesie reqs */
   selectedAudioFormatIds: FormatId[];
   /** @NOTE: This is the same as preferred_video_format_ids (pvi) on onesie reqs */
@@ -58,7 +56,7 @@ function createBaseVideoPlaybackAbrRequest(): VideoPlaybackAbrRequest {
     bufferedRanges: [],
     mediaStartTimeMs: undefined,
     videoPlaybackUstreamerConfig: undefined,
-    partialSegment: undefined,
+    partialSegments: [],
     selectedAudioFormatIds: [],
     selectedVideoFormatIds: [],
     selectedCaptionFormatIds: [],
@@ -89,8 +87,8 @@ export const VideoPlaybackAbrRequest: MessageFns<VideoPlaybackAbrRequest> = {
     if (message.videoPlaybackUstreamerConfig !== undefined) {
       writer.uint32(42).bytes(message.videoPlaybackUstreamerConfig);
     }
-    if (message.partialSegment !== undefined) {
-      PartialSegment.encode(message.partialSegment, writer.uint32(50).fork()).join();
+    for (const v of message.partialSegments) {
+      PartialSegment.encode(v!, writer.uint32(50).fork()).join();
     }
     for (const v of message.selectedAudioFormatIds) {
       FormatId.encode(v!, writer.uint32(130).fork()).join();
@@ -183,7 +181,7 @@ export const VideoPlaybackAbrRequest: MessageFns<VideoPlaybackAbrRequest> = {
               break;
             }
 
-            message.partialSegment = PartialSegment.decode(reader, reader.uint32());
+            message.partialSegments.push(PartialSegment.decode(reader, reader.uint32()));
             continue;
           }
           case 16: {

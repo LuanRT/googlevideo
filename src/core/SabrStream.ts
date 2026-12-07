@@ -942,6 +942,7 @@ export class SabrStream extends EventEmitterLike<SabrStreamEvents> {
       selectedAudioFormatIds,
       selectedVideoFormatIds,
       selectedCaptionFormatIds: [],
+      partialSegments: [],
       videoPlaybackUstreamerConfig,
       streamerContext: {
         clientInfo,

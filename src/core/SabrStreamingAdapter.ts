@@ -363,6 +363,7 @@ export class SabrStreamingAdapter {
       },
       bufferedRanges: [],
       initializationFormatIds: [],
+      partialSegments: [],
       selectedAudioFormatIds: [ activeFormats.audioFormat || {} ],
       selectedVideoFormatIds: [ activeFormats.videoFormat || {} ],
       selectedCaptionFormatIds: [],

@@ -15,7 +15,7 @@ message VideoPlaybackAbrRequest {
   repeated BufferedRange buffered_ranges = 3;
   optional uint64 media_start_time_ms = 4;
   optional bytes video_playback_ustreamer_config = 5;
-  optional PartialSegment partial_segment = 6; // @NOTE: If a request is aborted mid-segment, this is used to indicate from where in that segment to continue.
+  repeated PartialSegment partial_segments = 6; // @NOTE: If a request is aborted mid-segment, this is used to indicate from where in that segment to continue.
   repeated .misc.FormatId selected_audio_format_ids = 16; // @NOTE: This is the same as preferred_audio_format_ids (pai) on onesie reqs
   repeated .misc.FormatId selected_video_format_ids = 17; // @NOTE: This is the same as preferred_video_format_ids (pvi) on onesie reqs
   repeated .misc.FormatId selected_caption_format_ids = 18; // @TODO: Check if onesie has an equivalent field for this
