@@ -1,5 +1,18 @@
 # Changelog
 
+## [5.2.0](https://github.com/LuanRT/googlevideo/compare/googlevideo-v5.1.0...googlevideo-v5.2.0) (2026-12-07)
+
+
+### Features
+
+* **BufferedRange:** Update field names ([d3b36db](https://github.com/LuanRT/googlevideo/commit/d3b36db5cc4bb0b3c339d285018ee933f514794c))
+* **protos:** Add `PartialSegment` and update `VideoPlaybackAbrRequest` ([#76](https://github.com/LuanRT/googlevideo/issues/76)) ([30f3734](https://github.com/LuanRT/googlevideo/commit/30f373435b9e95e94a33b0ab14926dd690212046))
+
+
+### Bug Fixes
+
+* **VideoPlaybackAbrRequest:** Make `partialSegments` a repeated field ([ef60146](https://github.com/LuanRT/googlevideo/commit/ef6014647b27cc3074ee2f2adc6c575591a8b032))
+
 ## [5.1.0](https://github.com/LuanRT/googlevideo/compare/googlevideo-v5.0.1...googlevideo-v5.1.0) (2026-11-30)
 
 
