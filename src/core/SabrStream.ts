@@ -371,9 +371,9 @@ export class SabrStream extends EventEmitterLike<SabrStreamEvents> {
         abrState.timeSinceLastSeek = elapsedTimeMs;
         abrState.timeSinceLastActionMs = elapsedTimeMs;
         abrState.elapsedWallTimeMs = elapsedTimeMs;
-        abrState.bandwidthEstimate = Math.round(this.bandwidth.get()).toString();
+        abrState.bandwidthEstimateBytesPerSec = Math.round(this.bandwidth.get()).toString();
 
-        this.logger.debug(TAG, `Starting new segment fetch, playerTimeMs=${abrState.playerTimeMs}, bandwidthEstimate=${abrState.bandwidthEstimate ?? 'n/a'}, elapsedWallTimeMs=${abrState.elapsedWallTimeMs}`);
+        this.logger.debug(TAG, `Starting new segment fetch, playerTimeMs=${abrState.playerTimeMs}, bandwidthEstimate=${abrState.bandwidthEstimateBytesPerSec ?? 'n/a'}, elapsedWallTimeMs=${abrState.elapsedWallTimeMs}`);
 
         this.checkForStall(options.stallDetectionMs);
 

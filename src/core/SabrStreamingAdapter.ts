@@ -353,7 +353,7 @@ export class SabrStreamingAdapter {
         playbackRate: this.playerAdapter.getPlaybackRate(),
         playerTimeMs: Math.round((request.segment.getStartTime() ?? this.lastPlayerTimeSecs) * 1000).toString(),
         clientViewportIsFlexible: false,
-        bandwidthEstimate: Math.round(this.playerAdapter.getBandwidthEstimate() || 0).toString(),
+        bandwidthEstimateBytesPerSec: Math.round(this.playerAdapter.getBandwidthEstimate() || 0).toString(),
         drcEnabled: currentFormat?.isVb ? false : currentFormat?.isDrc ?? false,
         enabledTrackTypesBitfield: currentFormat.width ? EnabledTrackTypes.VIDEO_ONLY : EnabledTrackTypes.AUDIO_ONLY,
         audioTrackId: currentFormat.audioTrackId,

@@ -14,7 +14,7 @@ message ClientAbrState {
   optional int64 client_bitrate_cap_bytes_per_sec = 20;
   optional int32 sticky_resolution = 21;
   optional bool client_viewport_is_flexible = 22;
-  optional int64 bandwidth_estimate = 23;
+  optional int64 bandwidth_estimate_bytes_per_sec = 23;
   optional .misc.AudioQuality min_audio_quality = 24;
   optional .misc.AudioQuality max_audio_quality = 25;
   optional .misc.VideoQualitySetting video_quality_setting = 26;

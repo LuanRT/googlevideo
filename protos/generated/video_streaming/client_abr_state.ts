@@ -29,7 +29,7 @@ export interface ClientAbrState {
   clientBitrateCapBytesPerSec?: string | undefined;
   stickyResolution?: number | undefined;
   clientViewportIsFlexible?: boolean | undefined;
-  bandwidthEstimate?: string | undefined;
+  bandwidthEstimateBytesPerSec?: string | undefined;
   minAudioQuality?: AudioQuality | undefined;
   maxAudioQuality?: AudioQuality | undefined;
   videoQualitySetting?: VideoQualitySetting | undefined;
@@ -89,7 +89,7 @@ function createBaseClientAbrState(): ClientAbrState {
     clientBitrateCapBytesPerSec: undefined,
     stickyResolution: undefined,
     clientViewportIsFlexible: undefined,
-    bandwidthEstimate: undefined,
+    bandwidthEstimateBytesPerSec: undefined,
     minAudioQuality: undefined,
     maxAudioQuality: undefined,
     videoQualitySetting: undefined,
@@ -162,8 +162,8 @@ export const ClientAbrState: MessageFns<ClientAbrState> = {
     if (message.clientViewportIsFlexible !== undefined) {
       writer.uint32(176).bool(message.clientViewportIsFlexible);
     }
-    if (message.bandwidthEstimate !== undefined) {
-      writer.uint32(184).int64(message.bandwidthEstimate);
+    if (message.bandwidthEstimateBytesPerSec !== undefined) {
+      writer.uint32(184).int64(message.bandwidthEstimateBytesPerSec);
     }
     if (message.minAudioQuality !== undefined) {
       writer.uint32(192).int32(message.minAudioQuality);
@@ -378,7 +378,7 @@ export const ClientAbrState: MessageFns<ClientAbrState> = {
               break;
             }
 
-            message.bandwidthEstimate = reader.int64().toString();
+            message.bandwidthEstimateBytesPerSec = reader.int64().toString();
             continue;
           }
           case 24: {
