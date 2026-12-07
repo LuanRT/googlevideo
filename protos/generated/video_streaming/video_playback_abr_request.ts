@@ -9,9 +9,9 @@ import { BinaryReader, BinaryWriter } from "@bufbuild/protobuf/wire";
 import { FormatId } from "../misc/common.js";
 import { BufferedRange } from "./buffered_range.js";
 import { ClientAbrState } from "./client_abr_state.js";
+import { PartialSegment } from "./partial_segment.js";
 import { SsapPlaybackInfo } from "./ssap_playback_info.js";
 import { StreamerContext } from "./streamer_context.js";
-import { TimeRange } from "./time_range.js";
 
 export const protobufPackage = "video_streaming";
 
@@ -22,9 +22,12 @@ export interface VideoPlaybackAbrRequest {
   initializationFormatIds: FormatId[];
   bufferedRanges: BufferedRange[];
   mediaStartTimeMs?: string | undefined;
-  videoPlaybackUstreamerConfig?: Uint8Array | undefined;
-  field6?:
-    | UnknownMessage1
+  videoPlaybackUstreamerConfig?:
+    | Uint8Array
+    | undefined;
+  /** @NOTE: If a request is aborted mid-segment, this is used to indicate from where in that segment to continue. */
+  partialSegment?:
+    | PartialSegment
     | undefined;
   /** @NOTE: This is the same as preferred_audio_format_ids (pai) on onesie reqs */
   selectedAudioFormatIds: FormatId[];
@@ -42,14 +45,6 @@ export interface VideoPlaybackAbrRequest {
   field1000: UnknownMessage2[];
 }
 
-export interface UnknownMessage1 {
-  formatId?: FormatId | undefined;
-  lmt?: string | undefined;
-  sequenceNumber?: number | undefined;
-  timeRange?: TimeRange | undefined;
-  field5?: number | undefined;
-}
-
 export interface UnknownMessage2 {
   formatIds: FormatId[];
   ud: BufferedRange[];
@@ -63,7 +58,7 @@ function createBaseVideoPlaybackAbrRequest(): VideoPlaybackAbrRequest {
     bufferedRanges: [],
     mediaStartTimeMs: undefined,
     videoPlaybackUstreamerConfig: undefined,
-    field6: undefined,
+    partialSegment: undefined,
     selectedAudioFormatIds: [],
     selectedVideoFormatIds: [],
     selectedCaptionFormatIds: [],
@@ -89,13 +84,13 @@ export const VideoPlaybackAbrRequest: MessageFns<VideoPlaybackAbrRequest> = {
       BufferedRange.encode(v!, writer.uint32(26).fork()).join();
     }
     if (message.mediaStartTimeMs !== undefined) {
-      writer.uint32(32).int64(message.mediaStartTimeMs);
+      writer.uint32(32).uint64(message.mediaStartTimeMs);
     }
     if (message.videoPlaybackUstreamerConfig !== undefined) {
       writer.uint32(42).bytes(message.videoPlaybackUstreamerConfig);
     }
-    if (message.field6 !== undefined) {
-      UnknownMessage1.encode(message.field6, writer.uint32(50).fork()).join();
+    if (message.partialSegment !== undefined) {
+      PartialSegment.encode(message.partialSegment, writer.uint32(50).fork()).join();
     }
     for (const v of message.selectedAudioFormatIds) {
       FormatId.encode(v!, writer.uint32(130).fork()).join();
@@ -172,7 +167,7 @@ export const VideoPlaybackAbrRequest: MessageFns<VideoPlaybackAbrRequest> = {
               break;
             }
 
-            message.mediaStartTimeMs = reader.int64().toString();
+            message.mediaStartTimeMs = reader.uint64().toString();
             continue;
           }
           case 5: {
@@ -188,7 +183,7 @@ export const VideoPlaybackAbrRequest: MessageFns<VideoPlaybackAbrRequest> = {
               break;
             }
 
-            message.field6 = UnknownMessage1.decode(reader, reader.uint32());
+            message.partialSegment = PartialSegment.decode(reader, reader.uint32());
             continue;
           }
           case 16: {
@@ -269,96 +264,6 @@ export const VideoPlaybackAbrRequest: MessageFns<VideoPlaybackAbrRequest> = {
             }
 
             message.field1000.push(UnknownMessage2.decode(reader, reader.uint32()));
-            continue;
-          }
-        }
-        if ((tag & 7) === 4 || tag === 0) {
-          break;
-        }
-        reader.skip(tag & 7);
-      }
-      return message;
-    } finally {
-      (reader as any).__tsProtoDecodeDepth = previousRecursionDepth;
-    }
-  },
-};
-
-function createBaseUnknownMessage1(): UnknownMessage1 {
-  return { formatId: undefined, lmt: undefined, sequenceNumber: undefined, timeRange: undefined, field5: undefined };
-}
-
-export const UnknownMessage1: MessageFns<UnknownMessage1> = {
-  encode(message: UnknownMessage1, writer: BinaryWriter = new BinaryWriter()): BinaryWriter {
-    if (message.formatId !== undefined) {
-      FormatId.encode(message.formatId, writer.uint32(10).fork()).join();
-    }
-    if (message.lmt !== undefined) {
-      writer.uint32(16).sint64(message.lmt);
-    }
-    if (message.sequenceNumber !== undefined) {
-      writer.uint32(24).int32(message.sequenceNumber);
-    }
-    if (message.timeRange !== undefined) {
-      TimeRange.encode(message.timeRange, writer.uint32(34).fork()).join();
-    }
-    if (message.field5 !== undefined) {
-      writer.uint32(40).int32(message.field5);
-    }
-    return writer;
-  },
-
-  decode(input: BinaryReader | Uint8Array, length?: number): UnknownMessage1 {
-    const reader = input instanceof BinaryReader ? input : new BinaryReader(input);
-    const previousRecursionDepth = (reader as any).__tsProtoDecodeDepth ?? 0;
-    if (previousRecursionDepth >= 100) {
-      throw new globalThis.Error("protobuf decode recursion limit exceeded");
-    }
-    (reader as any).__tsProtoDecodeDepth = previousRecursionDepth + 1;
-    try {
-      const end = length === undefined ? reader.len : reader.pos + length;
-      const message = createBaseUnknownMessage1();
-      while (reader.pos < end) {
-        const tag = reader.uint32();
-        switch (tag >>> 3) {
-          case 1: {
-            if (tag !== 10) {
-              break;
-            }
-
-            message.formatId = FormatId.decode(reader, reader.uint32());
-            continue;
-          }
-          case 2: {
-            if (tag !== 16) {
-              break;
-            }
-
-            message.lmt = reader.sint64().toString();
-            continue;
-          }
-          case 3: {
-            if (tag !== 24) {
-              break;
-            }
-
-            message.sequenceNumber = reader.int32();
-            continue;
-          }
-          case 4: {
-            if (tag !== 34) {
-              break;
-            }
-
-            message.timeRange = TimeRange.decode(reader, reader.uint32());
-            continue;
-          }
-          case 5: {
-            if (tag !== 40) {
-              break;
-            }
-
-            message.field5 = reader.int32();
             continue;
           }
         }
