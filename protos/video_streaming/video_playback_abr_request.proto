@@ -12,7 +12,7 @@ message VideoPlaybackAbrRequest {
   optional ClientAbrState client_abr_state = 1;
   repeated .misc.FormatId initialization_format_ids = 2;
   repeated BufferedRange buffered_ranges = 3;
-  optional int64 media_start_time_ms = 4;
+  optional uint64 media_start_time_ms = 4;
   optional bytes video_playback_ustreamer_config = 5;
   optional UnknownMessage1 field6 = 6;
   repeated .misc.FormatId selected_audio_format_ids = 16; // @NOTE: This is the same as preferred_audio_format_ids (pai) on onesie reqs
@@ -29,10 +29,10 @@ message VideoPlaybackAbrRequest {
 
 message UnknownMessage1 {
   optional .misc.FormatId format_id = 1;
-  optional sint64 lmt = 2;
+  optional uint64 lmt = 2;
   optional int32 sequence_number = 3;
   optional TimeRange time_range = 4;
-  optional int32 field5 = 5;
+  optional int32 offset_from_start_of_segment = 5;
 }
 
 message UnknownMessage2 {
