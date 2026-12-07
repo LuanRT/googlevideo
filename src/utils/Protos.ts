@@ -21,6 +21,7 @@ export { AllowedCachedFormats } from '../../protos/generated/video_streaming/all
 export { SelectableFormats, SelectableFormats_SelectableFormat } from '../../protos/generated/video_streaming/selectable_formats.js';
 export { PrewarmConnection } from '../../protos/generated/video_streaming/prewarm_connection.js';
 
+export { PartialSegment } from '../../protos/generated/video_streaming/partial_segment.js';
 export { PlaybackCookie } from '../../protos/generated/video_streaming/playback_cookie.js';
 export { PlaybackStartPolicy } from '../../protos/generated/video_streaming/playback_start_policy.js';
 export { VideoPlaybackAbrRequest } from '../../protos/generated/video_streaming/video_playback_abr_request.js';

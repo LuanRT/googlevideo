@@ -7,6 +7,7 @@ import "video_streaming/client_abr_state.proto";
 import "video_streaming/streamer_context.proto";
 import "video_streaming/time_range.proto";
 import "video_streaming/ssap_playback_info.proto";
+import "video_streaming/partial_segment.proto";
 
 message VideoPlaybackAbrRequest {
   optional ClientAbrState client_abr_state = 1;
@@ -14,7 +15,7 @@ message VideoPlaybackAbrRequest {
   repeated BufferedRange buffered_ranges = 3;
   optional uint64 media_start_time_ms = 4;
   optional bytes video_playback_ustreamer_config = 5;
-  optional UnknownMessage1 field6 = 6;
+  optional PartialSegment partial_segment = 6; // @NOTE: If a request is aborted mid-segment, this is used to indicate from where in that segment to continue.
   repeated .misc.FormatId selected_audio_format_ids = 16; // @NOTE: This is the same as preferred_audio_format_ids (pai) on onesie reqs
   repeated .misc.FormatId selected_video_format_ids = 17; // @NOTE: This is the same as preferred_video_format_ids (pvi) on onesie reqs
   repeated .misc.FormatId selected_caption_format_ids = 18; // @TODO: Check if onesie has an equivalent field for this
@@ -25,14 +26,6 @@ message VideoPlaybackAbrRequest {
   repeated SsapPlaybackInfo ssap_playback_infos = 24;
   optional bytes unused_bloat_size_bytes = 25; // @NOTE: What even is this? On web, it's only set if exp html5_sabr_unused_bloat_size_bytes > 0 (as `new Uint8Array(value_of_html5_sabr_unused_bloat_size_bytes_here)`)
   repeated UnknownMessage2 field1000 = 1000;
-}
-
-message UnknownMessage1 {
-  optional .misc.FormatId format_id = 1;
-  optional uint64 lmt = 2;
-  optional int32 sequence_number = 3;
-  optional TimeRange time_range = 4;
-  optional int32 offset_from_start_of_segment = 5;
 }
 
 message UnknownMessage2 {
