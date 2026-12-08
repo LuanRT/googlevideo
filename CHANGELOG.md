@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.2.1](https://github.com/LuanRT/googlevideo/compare/googlevideo-v5.2.0...googlevideo-v5.2.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ClientAbrState:** Correct name for field 23 ([5d110c2](https://github.com/LuanRT/googlevideo/commit/5d110c2690356e9a0102091133a15430d9a4f33a))
+
 ## [5.2.0](https://github.com/LuanRT/googlevideo/compare/googlevideo-v5.1.0...googlevideo-v5.2.0) (2026-12-07)
 
 
