@@ -21,6 +21,6 @@ message MediaHeader {
   optional int64 segment_length_bytes = 14;
   optional TimeRange time_range = 15;
   optional uint64 segment_lmt = 16;
-  optional int64 offset_from_start_of_segment = 17; // @TODO: unsure if this is 17
-  optional int64 partial_bytes_to_return = 18; // @TODO: unsure if this is 18
+  optional int64 offset_from_start_of_segment = 17;
+  optional int64 partial_bytes_to_return = 18;
 }
